@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calvarina. Il softair con il via sincronizzato</title>
+<meta name="description" content="Un server tiene la partita di softair, i telefoni Android partono tutti nello stesso istante. Deathmatch, Cattura la bandiera, Dominio e Bomba. Gratis e open source.">
+<meta name="theme-color" content="#0B0D17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23F26946'/%3E%3Cpath d='M20 8.5A11.5 11.5 0 1 1 8.5 20' fill='none' stroke='%230B0D17' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='20' r='4.4' fill='%230B0D17'/%3E%3C/svg%3E">
+<!-- DA CAMBIARE QUANDO VAI ONLINE: sostituisci https://INDIRIZZO-DEL-SITO con l'indirizzo vero del sito (4 righe qui sotto) -->
+<link rel="canonical" href="https://INDIRIZZO-DEL-SITO/">
+<meta property="og:url" content="https://INDIRIZZO-DEL-SITO/">
+<meta property="og:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<meta name="twitter:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<!-- fine delle righe da cambiare -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Calvarina">
+<meta property="og:title" content="Calvarina. Il softair con il via sincronizzato">
+<meta property="og:description" content="Un server tiene la partita di softair, i telefoni Android partono tutti nello stesso istante. Deathmatch, Cattura la bandiera, Dominio e Bomba. Gratis e open source.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="env" aria-hidden="true"><i></i><i></i></div>
+<nav class="nav" aria-label="Principale">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-current="page" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+    <ul class="nav-links" id="menu">
+      <li><a href="come-funziona.html">Come funziona</a></li>
+      <li><a href="guida.html">Guida</a></li>
+      <li><a href="problemi.html">Problemi</a></li>
+      <li><a href="commenti.html">Commenti</a></li>
+      <li><a href="chi-siamo.html">Chi siamo</a></li>
+    </ul>
+    <a class="btn btn-sm" href="download.html">Scarica gratis</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri o chiudi il menu"><span></span></button>
+  </div>
+</nav>
+<main id="main" tabindex="-1">
+
+<!-- ============ HERO CON LO SCROLL (schermi grandi) ============ -->
+<section class="hero" aria-label="Il via, uguale per tutti">
+  <div class="stage">
+    <div class="poster poster-start" aria-hidden="true"></div>
+    <div class="poster poster-end" aria-hidden="true"></div>
+    <video preload="none" muted playsinline disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="flash" aria-hidden="true"></div>
+
+    <div class="count" aria-hidden="true">
+      <span class="count-label">La partita inizia tra</span>
+      <span class="count-num">10</span>
+    </div>
+
+    <div class="band" data-fx="drift" data-a="0" data-b="0.26">
+      <span class="chip">Prima</span>
+      <p class="line">Basta urlare «VIA!»</p>
+      <p class="sub">Qualcuno partiva sempre un secondo prima.</p>
+    </div>
+    <div class="band" data-fx="focus" data-a="0.30" data-b="0.56">
+      <span class="chip">Adesso</span>
+      <p class="line">Ogni telefono regola l'orologio sul server.</p>
+      <p class="sub">Anche con il Wi-Fi che arranca in mezzo al bosco.</p>
+    </div>
+    <div class="band" data-fx="rise" data-a="0.60" data-b="0.84">
+      <span class="chip">Risultato</span>
+      <p class="line">Lo stesso istante, per tutti.</p>
+      <p class="sub">Fischio e schermata scattano insieme su ogni telefono.</p>
+    </div>
+    <div class="band band-settle" data-fx="settle" data-a="0.88" data-b="1" data-ramp="0.075">
+      <span class="via">VIA!</span>
+      <h1>Calvarina</h1>
+      <p class="sub">Il softair con il via sincronizzato. Un server tiene la partita, i vostri telefoni fanno il resto. Gratis, open source, senza Internet.</p>
+      <div class="hero-cta">
+        <a class="btn" href="download.html">Scarica gratis</a>
+        <a class="quiet link-arrow" href="come-funziona.html">Guarda come funziona</a>
+        <button class="whistle" type="button" data-whistle>
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h10l6-3v4a6 6 0 1 1-10.500 4H3z"/><circle cx="13.500" cy="13.500" r="1.600"/></svg>
+          Senti il fischio
+        </button>
+      </div>
+    </div>
+
+    <div class="cue" aria-hidden="true">Scorri per il conto alla rovescia</div>
+    <svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="126" style="stroke-dashoffset:var(--ld,126)"/></svg>
+  </div>
+</section>
+
+<!-- ============ HERO FISSA (telefoni, tablet in verticale, riduci movimento) ============ -->
+<section class="hero-static" aria-label="Calvarina">
+  <div>
+    <span class="via">VIA!</span>
+    <h1>Calvarina</h1>
+    <p class="sub">Il softair con il via sincronizzato. Un server tiene la partita, i vostri telefoni fanno il resto. Gratis, open source, senza Internet.</p>
+    <a class="btn" href="download.html">Scarica gratis</a>
+    <p class="after">Prima ci urlavamo «VIA!». Adesso parte per tutti nello stesso istante.</p>
+  </div>
+</section>
+
+<!-- ============ A. LA STORIA ============ -->
+<section class="sec" aria-labelledby="t-storia">
+  <div class="wrap story">
+    <div class="story-quote rv">
+      <span class="kicker">La storia vera</span>
+      <h2 class="h-lg" id="t-storia">Prima ci urlavamo <em>«VIAA!»</em> da una parte all'altra del bosco.</h2>
+      <svg class="shout" viewBox="0 0 520 54" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M6 9v36"/><path d="M18 3v48"/><path d="M30 14v26"/><path d="M42 6v42"/><path d="M54 18v18"/><path d="M66 2v50"/><path d="M78 11v32"/><path d="M90 20v14"/><path d="M102 7v40"/><path d="M114 15v24"/><path d="M126 4v46"/><path d="M138 19v16"/><path d="M150 10v34"/><path d="M162 16v22"/><path d="M174 8v38"/><path d="M186 21v12"/><path d="M198 13v28"/><path d="M210 18v18"/><path d="M222 22v10"/><path d="M234 17v20"/><path d="M246 23v8"/><path d="M258 20v14"/><path d="M270 24v6"/><path d="M282 22v10"/><path d="M294 25v4"/><path d="M306 27h208"/>
+      </svg>
+    </div>
+    <div class="story-text rv" style="--i:2">
+      <p>Qualcuno sentiva, qualcuno no, qualcuno era già partito. Giochiamo a softair da tre anni e un modo decente per far iniziare una partita non l'avevamo. In più volevamo da sempre una bomba come in CS:GO. Così ce lo siamo costruiti: un server che tiene la partita e un'app che la porta su ogni telefono.</p>
+      <p class="sign">Mario, Muddy Fighters, Vicenza</p>
+      <a class="link-arrow" href="chi-siamo.html">Chi siamo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ B. TRE PASSI ============ -->
+<section class="sec" aria-labelledby="t-passi">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2 class="h-xl" id="t-passi">Tre passi e si gioca.</h2>
+    </div>
+    <ol class="steps" data-in>
+      <li class="step rv">
+        <span class="step-n" aria-hidden="true">1</span>
+        <h3>Accendi il server</h3>
+        <p>Un PC Windows o Linux, oppure un Raspberry Pi, fa da arbitro: tiene il tempo, i punti e le regole. Internet non serve. Basta una rete Wi-Fi, anche l'hotspot di un telefono.</p>
+        <div class="step-shot">
+          <div class="window">
+            <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>192.168.1.10:5080</span></div>
+            <div class="window-body"><img src="assets/img/server/lobby.webp" width="1280" height="800" loading="lazy" alt="La pagina Lobby del server aperta nel browser: modalità Bomba e tre squadre con i telefoni collegati."></div>
+          </div>
+        </div>
+      </li>
+      <li class="step rv" style="--i:1">
+        <span class="step-n" aria-hidden="true">2</span>
+        <h3>Collega i telefoni</h3>
+        <p>Ogni giocatore apre l'app, scrive l'indirizzo del server, sceglie squadra e nome.</p>
+        <div class="step-shot">
+          <img class="phone" src="assets/img/telefono/03_scegli-squadra.webp" width="702" height="1400" loading="lazy" alt="L'app sul telefono: scelta della squadra tra Rossa, Blu e Verde e nome del giocatore.">
+        </div>
+      </li>
+      <li class="step rv" style="--i:2">
+        <span class="step-n" aria-hidden="true">3</span>
+        <h3>Gioca</h3>
+        <p>L'organizzatore sceglie la modalità dal browser e avvia. Quando tutti sono pronti parte il conto alla rovescia, e il fischio d'inizio suona nello stesso istante su ogni telefono.</p>
+        <div class="step-shot">
+          <img class="phone" src="assets/img/telefono/07_conto-alla-rovescia.webp" width="702" height="1400" loading="lazy" alt="L'app sul telefono durante il conto alla rovescia: La partita inizia tra 4, con il pulsante Ferma.">
+        </div>
+      </li>
+    </ol>
+    <p class="steps-more rv"><a class="link-arrow" href="come-funziona.html">La spiegazione in breve</a></p>
+  </div>
+</section>
+
+<!-- ============ C. LE MODALITA ============ -->
+<section class="sec modes" aria-labelledby="t-modi">
+  <div class="target" style="top:38%" aria-hidden="true"><svg viewBox="0 0 56 56"><circle class="plate" cx="28" cy="28" r="26"/><circle class="r" cx="28" cy="28" r="18"/><circle class="r" cx="28" cy="28" r="10"/><circle class="c" cx="28" cy="28" r="3.5"/><path class="crack" d="M33.5 22.5l5-6M22 23.5l-6.5-4M22.5 34l-4.500 6.500M34.5 33.5l7 3.500M28 21v-7.500"/><path class="hole" d="M28 21.500c2.600-.400 3.400 1.200 5 2 1.900 1 2.100 2.900 1.400 4.600-.600 1.600.200 3.400-1.600 4.600-1.500 1-2.900.600-4.400 1.100-1.900.600-3.600 0-4.700-1.500-1-1.300-2.600-1.900-2.600-3.900 0-1.700 1.200-2.500 1.700-3.900.700-1.900 2.600-2.700 5.200-3z"/><g class="dust"><circle cx="28" cy="28" r="2.200"/><circle cx="28" cy="28" r="1.800"/><circle cx="28" cy="28" r="2.400"/><circle cx="28" cy="28" r="1.600"/><circle cx="28" cy="28" r="2"/><circle cx="28" cy="28" r="1.500"/></g></svg></div>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">4 modalità</span>
+      <h2 class="h-lg" id="t-modi">Deathmatch, Cattura la bandiera, Dominio e Bomba.</h2>
+    </div>
+    <div class="modes-grid">
+      <div class="mode-tabs rv" role="tablist" aria-label="Modalità di gioco" aria-orientation="vertical">
+        <button class="mode-tab" type="button" role="tab" id="tab-deathmatch" data-mode="deathmatch" aria-controls="mode-phone" aria-selected="true">
+          <b>Deathmatch <i>01</i></b>
+          <span><em>Premi «Sono stato colpito». Vince la squadra con meno morti.</em></span>
+        </button>
+        <button class="mode-tab" type="button" role="tab" id="tab-bandiera" data-mode="bandiera" aria-controls="mode-phone" aria-selected="false">
+          <b>Cattura la bandiera <i>02</i></b>
+          <span><em>Le bandiere sono carte NFC, oppure codici segreti. Portale in base e scansionale. Tre varianti: statica, dinamica, sparsa.</em></span>
+        </button>
+        <button class="mode-tab" type="button" role="tab" id="tab-dominio" data-mode="dominio" aria-controls="mode-phone" aria-selected="false">
+          <b>Dominio <i>03</i></b>
+          <span><em>Tieni il punto più a lungo degli altri. Lo schermo di ogni telefono si colora della squadra che domina.</em></span>
+        </button>
+        <button class="mode-tab" type="button" role="tab" id="tab-bomba" data-mode="bomba" aria-controls="mode-phone" aria-selected="false">
+          <b>Bomba <i>04</i></b>
+          <span><em>Gli attaccanti la innescano, i difensori la disinnescano. Provala qui sotto.</em></span>
+        </button>
+      </div>
+      <div class="mode-phone rv" id="mode-phone" role="tabpanel" style="--i:2">
+        <img class="on" data-mode="deathmatch" src="assets/img/telefono/08_deathmatch.webp" width="702" height="1400" loading="lazy" alt="Deathmatch sul telefono: il pulsante Sono stato colpito, le morti per squadra e il timer.">
+        <img data-mode="bandiera" src="assets/img/telefono/15_cattura-bandiera-codici.webp" width="702" height="1400" loading="lazy" alt="Cattura la bandiera sul telefono: il codice della propria bandiera, il campo per catturare e i punteggi.">
+        <img data-mode="dominio" data-team="blu" src="assets/img/telefono/10_dominio-blu.webp" width="702" height="1400" loading="lazy" alt="Dominio sul telefono: lo schermo intero è blu perché domina la squadra Blu.">
+        <img data-mode="dominio" data-team="rossa" src="assets/img/telefono/11_dominio-rossa.webp" width="702" height="1400" loading="lazy" alt="Dominio sul telefono: lo schermo intero è rosso perché domina la squadra Rossa.">
+        <img data-mode="bomba" src="assets/img/telefono/13_bomba-innescata.webp" width="702" height="1400" loading="lazy" alt="Bomba sul telefono: Bomba innescata, con il timer rosso a 01:37.">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ D. BOMBA, IL MOMENTO INTERATTIVO ============ -->
+<section class="sec" id="bomba" aria-labelledby="t-bomba">
+  <div class="wrap bomb-grid">
+    <div class="bomb-copy rv">
+      <span class="kicker">Modalità Bomba</span>
+      <h2 class="h-lg" id="t-bomba">Gli attaccanti l'hanno innescata. Hai trenta secondi.</h2>
+      <p>Come in CS:GO. Gli attaccanti innescano la bomba con la carta-chiave o con un codice. I difensori la disinnescano tenendo premuto un tasto o risolvendo un minigioco. Prima del BOOM.</p>
+      <p class="note muted">Nel gioco vero i secondi li decide l'organizzatore, da 1 a 120.</p>
+    </div>
+    <div class="bomb rv" role="group" aria-label="Prova a disinnescare la bomba" style="--i:2">
+      <div class="bomb-bar">
+        <div><b>Bomba</b><span>In gioco</span></div>
+      </div>
+      <div class="bomb-body">
+        <div class="bomb-timer" aria-hidden="true">00:30</div>
+        <p class="bomb-status" data-text="Disinnesca la bomba!">Disinnesca la bomba!</p>
+        <button class="hold" type="button" aria-describedby="bomb-help">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="track" cx="50" cy="50" r="47"/><circle class="fill" cx="50" cy="50" r="47" pathLength="1"/></svg>
+          <span>Tieni premuto per disinnescare</span>
+        </button>
+        <p class="bomb-help" id="bomb-help">Tieni premuto 3 secondi. Se molli, l'anello torna indietro.<br>Con la tastiera: tieni premuta la <kbd>barra spaziatrice</kbd>.</p>
+        <div class="bomb-end win">
+          <strong>Bomba disinnescata!</strong>
+          <p>Vincono i difensori.</p>
+          <a class="link-arrow" href="guida.html#bomba">Come funziona la modalità Bomba</a>
+          <button class="btn btn-ghost btn-sm" type="button" data-retry>Gioca ancora</button>
+        </div>
+        <div class="bomb-end lose">
+          <strong>BOOM!</strong>
+          <p>La bomba è esplosa.</p>
+          <button class="btn btn-sm" type="button" data-retry>Riprova</button>
+        </div>
+        <p class="sr-only bomb-live" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ E. LA SINCRONIZZAZIONE ============ -->
+<section class="sec" aria-labelledby="t-sync">
+  <div class="wrap sync-grid">
+    <div class="sync-copy rv">
+      <span class="kicker">Il punto forte</span>
+      <h2 class="h-lg" id="t-sync">Il server non dice «parti ora». Dice quando.</h2>
+      <p>In mezzo al bosco i messaggi arrivano a ogni telefono con un ritardo diverso. Per questo ogni telefono regola il proprio orologio su quello del server, come fanno i videogiochi online. Poi il server annuncia l'istante esatto dell'inizio e ogni telefono parte da solo, al momento giusto. Vale anche per la fine a tempo.</p>
+      <ul class="stats">
+        <li class="stat"><b>10</b><span>ping appena ti colleghi</span></li>
+        <li class="stat"><b>3 s</b><span>tra un controllo e l'altro</span></li>
+        <li class="stat"><b>5</b><span>i campioni più veloci, di cui si usa la mediana</span></li>
+      </ul>
+      <a class="link-arrow" href="guida.html#sincronizzazione">I dettagli nella guida</a>
+    </div>
+    <figure class="sync-fig rv" data-in style="--i:2">
+      <svg class="dia" viewBox="0 0 520 300" role="img" aria-label="Schema: il messaggio del server arriva ai tre telefoni in momenti diversi, ma tutti partono insieme nell'istante annunciato.">
+        <text class="lbl" x="0" y="54">Server</text>
+        <text class="lbl" x="0" y="124">Telefono A</text>
+        <text class="lbl" x="0" y="184">Telefono B</text>
+        <text class="lbl" x="0" y="244">Telefono C</text>
+        <path class="row" d="M96 50H510M96 120H510M96 180H510M96 240H510"/>
+        <path class="msg" pathLength="1" d="M150 50L212 120"/>
+        <path class="msg" pathLength="1" d="M150 50L318 180"/>
+        <path class="msg" pathLength="1" d="M150 50L262 240"/>
+        <circle class="go" cx="150" cy="50" r="6"/>
+        <circle class="dot" cx="212" cy="120" r="5"/>
+        <circle class="dot" cx="318" cy="180" r="5"/>
+        <circle class="dot" cx="262" cy="240" r="5"/>
+        <text x="150" y="34" text-anchor="middle">annuncio</text>
+        <text x="212" y="140" text-anchor="middle">arriva presto</text>
+        <text x="318" y="200" text-anchor="middle">arriva tardi</text>
+        <text x="262" y="260" text-anchor="middle">arriva a metà</text>
+        <path class="t0" pathLength="1" d="M420 26V268"/>
+        <circle class="go" cx="420" cy="120" r="7"/>
+        <circle class="go" cx="420" cy="180" r="7"/>
+        <circle class="go" cx="420" cy="240" r="7"/>
+        <text class="hot" x="420" y="16" text-anchor="middle">l'istante annunciato</text>
+        <text class="hot" x="420" y="288" text-anchor="middle">VIA per tutti</text>
+        <text x="510" y="288" text-anchor="end">tempo</text>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ F. CLUB E TORNEI ============ -->
+<section class="sec" aria-labelledby="t-club">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Per club e tornei</span>
+      <h2 class="h-lg" id="t-club">Fatto anche per chi non sta alle regole.</h2>
+    </div>
+    <div class="club-grid">
+      <div class="club-shot rv" data-live>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>192.168.1.10:5080/dashboard.html</span></div>
+          <div class="window-body"><img src="assets/img/server/dashboard.webp" width="1280" height="2256" loading="lazy" alt="La Dashboard dell'organizzatore: partita, squadre, opzioni della modalità, dispositivi collegati, carte accettate, storico e statistiche con i grafici."></div>
+        </div>
+      </div>
+      <ul class="club-list rv" style="--i:2">
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="24" height="16" rx="3"/><path d="M11 20a5 5 0 0 1 0-8M15 22a8 8 0 0 0 0-12"/></svg>
+          <h3>Solo carte registrate</h3>
+          <p>Il server accetta le carte NFC registrate dall'organizzatore. Quelle portate da casa no.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3"/><rect x="13" y="15" width="6" height="5" rx="1"/><path d="M14 15v-2a2 2 0 0 1 4 0v2"/></svg>
+          <h3>App bloccata sullo schermo</h3>
+          <p>Niente tasto indietro, niente uscite per sbaglio, schermo sempre acceso.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l10 4v8c0 7-4.500 11.500-10 14C10.500 26.500 6 22 6 15V7z"/><path d="M11.500 16l3.500 3.500 6-7"/></svg>
+          <h3>Pagina di gioco protetta</h3>
+          <p>Si apre solo sui dispositivi autorizzati. Nessuno assegna il Dominio alla propria squadra dal telefono.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="16" r="6"/><path d="M17 16h12M24 16v5M28 16v3"/></svg>
+          <h3>Password cifrata</h3>
+          <p>La password dell'organizzatore è salvata con Argon2id. Nemmeno chi apre il database la legge.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28h24M8 24v-8M14 24V8M20 24v-12M26 24v-5"/></svg>
+          <h3>Storico e statistiche</h3>
+          <p>Partite, vittorie e durate con i grafici. Le partite fermate con l'emergenza non contano.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ G. TRE SENZA ============ -->
+<section class="senza" aria-label="Senza Internet, senza carte NFC, senza pagare">
+  <div class="wrap">
+    <ul>
+      <li class="rv"><b>Senza <i>Internet.</i></b><span>Tutto resta nella rete locale: una Wi-Fi o un hotspot.</span></li>
+      <li class="rv" style="--i:1"><b>Senza <i>carte NFC.</i></b><span>Un telefono può fare da carta, oppure si usano codici a 3 o 4 cifre.</span></li>
+      <li class="rv" style="--i:2"><b>Senza <i>pagare.</i></b><span>Gratis e open source, licenza <span class="nb">GPL-3.0</span>.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ H. DOMANDE ============ -->
+<section class="sec" aria-labelledby="t-faq">
+  <div class="target" style="top:34%" aria-hidden="true"><svg viewBox="0 0 56 56"><circle class="plate" cx="28" cy="28" r="26"/><circle class="r" cx="28" cy="28" r="18"/><circle class="r" cx="28" cy="28" r="10"/><circle class="c" cx="28" cy="28" r="3.5"/><path class="crack" d="M33.5 22.5l5-6M22 23.5l-6.5-4M22.5 34l-4.500 6.500M34.5 33.5l7 3.500M28 21v-7.500"/><path class="hole" d="M28 21.500c2.600-.400 3.400 1.200 5 2 1.900 1 2.100 2.900 1.400 4.600-.600 1.600.200 3.400-1.600 4.600-1.500 1-2.900.600-4.400 1.100-1.900.600-3.600 0-4.700-1.500-1-1.300-2.600-1.900-2.600-3.900 0-1.700 1.200-2.500 1.700-3.900.700-1.900 2.600-2.700 5.200-3z"/><g class="dust"><circle cx="28" cy="28" r="2.200"/><circle cx="28" cy="28" r="1.800"/><circle cx="28" cy="28" r="2.400"/><circle cx="28" cy="28" r="1.600"/><circle cx="28" cy="28" r="2"/><circle cx="28" cy="28" r="1.500"/></g></svg></div>
+  <div class="wrap faq-grid">
+    <div class="sec-head rv">
+      <span class="kicker">Domande</span>
+      <h2 class="h-lg" id="t-faq">Risposte veloci, prima di scaricare.</h2>
+      <a class="link-arrow" href="problemi.html">Altri problemi? Guarda la risoluzione problemi.</a>
+    </div>
+    <div class="rv" style="--i:2">
+      <details class="q">
+        <summary>Serve Internet?</summary>
+        <div class="a"><p>No. Server e telefoni devono solo stare nella stessa rete locale: la Wi-Fi del campo o l'hotspot di un telefono.</p></div>
+      </details>
+      <details class="q">
+        <summary>Quanto costa?</summary>
+        <div class="a"><p>Niente. Calvarina è gratis e open source, con licenza <span class="nb">GPL-3.0</span>.</p></div>
+      </details>
+      <details class="q">
+        <summary>Funziona su iPhone?</summary>
+        <div class="a"><p>No, l'app è solo per Android, dalla versione 7.0 in su. Le pagine del server invece si aprono da qualsiasi browser.</p></div>
+      </details>
+      <details class="q">
+        <summary>Quanti giocatori e quante squadre?</summary>
+        <div class="a"><p>Servono almeno due squadre, ognuna con un telefono collegato. Sopra non c'è un limite.</p></div>
+      </details>
+      <details class="q">
+        <summary>Su cosa gira il server?</summary>
+        <div class="a"><p>Su un PC Windows o Linux, oppure su un Raspberry Pi 4 o 5.</p></div>
+      </details>
+      <details class="q">
+        <summary>E se cade la connessione?</summary>
+        <div class="a"><p>L'app si ricollega da sola e riprende il suo posto nella partita.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ I. CHIUSURA ============ -->
+<section class="final" data-in aria-labelledby="t-fine">
+  <div class="final-bg" data-bg="assets/img/hero-ending.jpg" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="t-fine"><span>Tre.</span> <span>Due.</span> <span>Uno.</span></h2>
+    <p>Scarica l'app e il server. La prossima partita parte per tutti insieme.</p>
+    <a class="btn" href="download.html">Scarica gratis</a>
+    <small>App Android e server per Windows, Linux e Raspberry Pi.</small>
+  </div>
+</section>
+
+</main>
+<div class="bb" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="index.html" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+        <p>Calvarina. Gestione partite softair.</p>
+        <p>Fatto dai Muddy Fighters, Vicenza.</p>
+        <p>Gratis e open source, licenza <span class="nb">GPL-3.0</span>.</p>
+      </div>
+      <div>
+        <h2>Il sito</h2>
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="come-funziona.html">Come funziona</a></li>
+          <li><a href="guida.html">Guida completa</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="problemi.html">Risoluzione problemi</a></li>
+          <li><a href="commenti.html">Commenti</a></li>
+          <li><a href="chi-siamo.html">Chi siamo e contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Il progetto</h2>
+        <ul>
+          <li><a href="https://github.com/mona123412/calvarina_server" rel="noopener">Codice del server su GitHub</a></li>
+          <li><a href="https://github.com/mona123412/app_calvarina" rel="noopener">Codice dell'app su GitHub</a></li>
+          <li><a href="mailto:muddyfighters.outdoor@gmail.com">muddyfighters.outdoor@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Il video in apertura è generato con l'intelligenza artificiale. Le schermate dell'app e del server sono vere.</span>
+      <span>Licenza <span class="nb">GPL-3.0</span></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

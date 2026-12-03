@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risoluzione problemi di Calvarina</title>
+<meta name="description" content="Il telefono non si collega, la partita non parte, l'NFC non legge? Le risposte ai problemi più comuni di Calvarina, divise per argomento e con la ricerca.">
+<meta name="theme-color" content="#0B0D17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23F26946'/%3E%3Cpath d='M20 8.5A11.5 11.5 0 1 1 8.5 20' fill='none' stroke='%230B0D17' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='20' r='4.4' fill='%230B0D17'/%3E%3C/svg%3E">
+<!-- DA CAMBIARE QUANDO VAI ONLINE: sostituisci https://INDIRIZZO-DEL-SITO con l'indirizzo vero del sito (4 righe qui sotto) -->
+<link rel="canonical" href="https://INDIRIZZO-DEL-SITO/problemi.html">
+<meta property="og:url" content="https://INDIRIZZO-DEL-SITO/problemi.html">
+<meta property="og:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<meta name="twitter:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<!-- fine delle righe da cambiare -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Calvarina">
+<meta property="og:title" content="Risoluzione problemi di Calvarina">
+<meta property="og:description" content="Il telefono non si collega, la partita non parte, l'NFC non legge? Le risposte ai problemi più comuni di Calvarina, divise per argomento e con la ricerca.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="env" aria-hidden="true"><i></i><i></i></div>
+<nav class="nav solid" aria-label="Principale">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+    <ul class="nav-links" id="menu">
+      <li><a href="come-funziona.html">Come funziona</a></li>
+      <li><a href="guida.html">Guida</a></li>
+      <li><a href="problemi.html" aria-current="page">Problemi</a></li>
+      <li><a href="commenti.html">Commenti</a></li>
+      <li><a href="chi-siamo.html">Chi siamo</a></li>
+    </ul>
+    <a class="btn btn-sm" href="download.html">Scarica gratis</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri o chiudi il menu"><span></span></button>
+  </div>
+</nav>
+<main id="main" tabindex="-1">
+
+<header class="page-head">
+  <span class="ghost" aria-hidden="true">?</span>
+  <div class="wrap">
+    <span class="kicker rv">Risoluzione problemi</span>
+    <h1 class="h-xl rv" style="--i:1">Qualcosa non va? Partiamo da qui.</h1>
+    <p class="lede rv" style="--i:2">Le voci sono prese dai messaggi veri dell'app e del server. Scrivi una parola, per esempio «firewall», «carta» o «password», oppure scegli un argomento.</p>
+    <div class="search rv" style="--i:3" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg>
+      <label class="sr-only" for="cerca">Cerca tra i problemi</label>
+      <input id="cerca" type="search" placeholder="Cerca: firewall, carta, password…" autocomplete="off" spellcheck="false">
+    </div>
+    <p class="search-info" aria-live="polite"></p>
+    <nav class="cats rv" style="--i:4" aria-label="Argomenti">
+      <a href="#connessione">Connessione</a>
+      <a href="#avvio">Avvio della partita</a>
+      <a href="#nfc">NFC</a>
+      <a href="#app">App sul telefono</a>
+      <a href="#server">Pagine web e server</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap issues">
+
+  <section class="issue-cat" id="connessione" style="margin-top:0">
+    <h2>Connessione</h2>
+    <details class="issue" id="non-si-collega" data-k="connessione connettere wifi wi-fi hotspot rete non funziona errore">
+      <summary>Il telefono non si collega al server</summary>
+      <div class="a">
+        <ul>
+          <li><strong>Stessa rete?</strong> Server e telefoni devono usare la stessa Wi-Fi o lo stesso hotspot.</li>
+          <li><strong>Indirizzo giusto?</strong> Controlla l'IP. La porta è la 5080: se l'hai cambiata scrivi <code>ip:porta</code>.</li>
+          <li><strong>Su Windows:</strong> consenti <code>Calvarina.Server</code> nel firewall, per le reti private.</li>
+          <li><strong>Rete che isola i dispositivi:</strong> alcune reti «ospiti» e alcuni hotspot non lasciano parlare i dispositivi tra loro (isolamento client, o AP isolation). Spegni quell'opzione oppure usa un'altra rete.</li>
+          <li><strong>Dati mobili:</strong> il telefono non deve stare sui dati mobili con il Wi-Fi spento.</li>
+        </ul>
+      </div>
+    </details>
+    <details class="issue" id="trovare-ip" data-k="indirizzo ip trovare quale">
+      <summary>Come trovo l'indirizzo IP del server?</summary>
+      <div class="a">
+        <p>Su <strong>Windows</strong> apri il Prompt dei comandi e scrivi <code>ipconfig</code>: è la riga «Indirizzo IPv4». Su <strong>Linux e Raspberry</strong> scrivi <code>hostname -I</code> nel terminale.</p>
+        <p>Usa l'indirizzo della rete in cui stanno i telefoni.</p>
+      </div>
+    </details>
+    <details class="issue" id="localhost-si-telefoni-no">
+      <summary>Dal PC del server funziona localhost:5080, ma dai telefoni no</summary>
+      <div class="a">
+        <p>È quasi sempre il firewall, oppure server e telefoni sono su due reti diverse. Guarda la prima voce di questa pagina.</p>
+      </div>
+    </details>
+    <details class="issue" id="porta-occupata">
+      <summary>La porta è occupata</summary>
+      <div class="a">
+        <p>La porta si cambia nel file <code>appsettings.json</code>, alla voce <code>Urls</code>. Per esempio <code>http://0.0.0.0:5090</code>. Poi sui telefoni scrivi <code>ip:5090</code>.</p>
+        <p>La 5080 è stata scelta perché la 5000 è spesso già presa da altri programmi.</p>
+      </div>
+    </details>
+    <details class="issue" id="scollegato">
+      <summary>Il telefono si è scollegato durante la partita</summary>
+      <div class="a">
+        <p>Si ricollega da solo. Se hai riavviato l'app, rientra con lo stesso nome e riprendi il tuo posto.</p>
+        <p>In lobby, un telefono scollegato da più di 3 minuti viene tolto dall'elenco.</p>
+      </div>
+    </details>
+    <details class="issue" id="nome-doppio">
+      <summary>«Esiste già un dispositivo con questo nome»</summary>
+      <div class="a"><p>Ogni telefono deve avere un nome diverso. Cambia il nome e rientra.</p></div>
+    </details>
+  </section>
+
+  <section class="issue-cat" id="avvio">
+    <h2>Avvio della partita</h2>
+    <details class="issue">
+      <summary>«Servono almeno 2 squadre con almeno un dispositivo collegato.»</summary>
+      <div class="a"><p>Almeno due squadre devono avere un telefono connesso. Controlla che i giocatori siano entrati in squadre diverse.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Ogni squadra deve avere almeno una carta assegnata. Mancano: …»</summary>
+      <div class="a"><p>Succede in Cattura la bandiera statica o dinamica con NFC. In Dashboard, assegna almeno una carta a ogni squadra.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Sparsa con NFC: registra almeno una carta neutra (senza squadra)…»</summary>
+      <div class="a"><p>La modalità sparsa usa carte senza squadra. Registrane almeno una in Dashboard, sezione Carte accettate.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Bomba: scegli una squadra attaccante che abbia almeno un dispositivo collegato.»</summary>
+      <div class="a"><p>In Dashboard, nelle opzioni della Bomba, scegli la squadra che innesca. Deve avere almeno un telefono collegato.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Bomba con NFC: registra almeno una carta da usare come chiave.»</summary>
+      <div class="a"><p>Registra una carta in Dashboard, oppure togli la spunta all'innesco con carta NFC e usa il codice.</p></div>
+    </details>
+    <details class="issue" id="attesa-carte">
+      <summary>Il telefono resta su «In attesa dell'elenco carte dal server…»</summary>
+      <div class="a"><p>In Dashboard premi <strong>Invia carte a tutti i telefoni</strong>.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Partita in corso: terminala prima di tornare alla lobby.»</summary>
+      <div class="a"><p>Prima termina la partita dalla Dashboard, poi torna alla lobby.</p></div>
+    </details>
+  </section>
+
+  <section class="issue-cat" id="nfc">
+    <h2>NFC</h2>
+    <details class="issue">
+      <summary>«Questo telefono non ha l'NFC.»</summary>
+      <div class="a"><p>Usa i codici numerici, oppure fai le scansioni con un altro telefono.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«L'NFC è spento.»</summary>
+      <div class="a"><p>Premi «Attiva NFC» nelle impostazioni dell'app.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Carta non presente tra quelle accettate.» oppure «Carta non registrata»</summary>
+      <div class="a"><p>Registra la carta in Dashboard e rimanda le carte ai telefoni con «Invia carte a tutti i telefoni».</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Questa carta non è della tua squadra.»</summary>
+      <div class="a"><p>Al check-in serve una carta assegnata alla propria squadra.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Questa carta non è una bandiera in questa partita.»</summary>
+      <div class="a"><p>La carta è registrata, ma non si usa in questa modalità o in questo tipo di partita. Per esempio, una carta di squadra nella modalità sparsa.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«… è già vostra.» oppure «… è già stata catturata e non si può riprendere.»</summary>
+      <div class="a"><p>Sono le regole della bandiera statica: una bandiera presa non si riprende.</p></div>
+    </details>
+    <details class="issue">
+      <summary>«Questo telefono non supporta l'emulazione di carte NFC.»</summary>
+      <div class="a"><p>Il telefono non può fare da carta. Usa carte fisiche oppure i codici.</p></div>
+    </details>
+    <details class="issue">
+      <summary>Il telefono usato come carta smette di funzionare</summary>
+      <div class="a"><p>Deve restare con lo schermo acceso e sulla schermata «Telefono come carta». Se esci da lì, la carta si disattiva.</p></div>
+    </details>
+    <details class="issue" id="lettore-usb" data-k="lettore nfc usb pcsc">
+      <summary>Il lettore USB non compare in Dashboard</summary>
+      <div class="a">
+        <p>Il pulsante «Leggi carta» appare solo se il server vede il lettore. Su Linux e Raspberry installa e avvia <code>pcscd</code>:</p>
+        <div class="code"><pre><code>sudo apt install pcscd libpcsclite1
+sudo systemctl enable --now pcscd</code></pre></div>
+        <p>Il lettore si può collegare anche a server già avviato.</p>
+      </div>
+    </details>
+  </section>
+
+  <section class="issue-cat" id="app">
+    <h2>App sul telefono</h2>
+    <details class="issue" data-k="chiudere uscita bloccata blocco indietro home">
+      <summary>Non riesco a uscire dall'app</summary>
+      <div class="a"><p>È voluto. Si esce dal pulsante <strong>Esci dall'app</strong> nella Home.</p></div>
+    </details>
+    <details class="issue">
+      <summary>Android chiede di «fissare» l'app</summary>
+      <div class="a"><p>È il blocco app: conferma. Sui telefoni normali il gesto di sistema per sbloccare esiste sempre. Tornando nell'app, il blocco viene chiesto di nuovo.</p></div>
+    </details>
+    <details class="issue">
+      <summary>Non sento i suoni</summary>
+      <div class="a"><p>Controlla <em>Impostazioni, Suoni</em> e il volume del telefono. I fischi di inizio e fine partita suonano sempre.</p></div>
+    </details>
+    <details class="issue" data-k="apk installare origini sconosciute non si installa">
+      <summary>Android blocca l'installazione</summary>
+      <div class="a"><p>Consenti «installa app sconosciute» per il browser o il gestore file con cui hai aperto l'APK.</p></div>
+    </details>
+  </section>
+
+  <section class="issue-cat" id="server">
+    <h2>Pagine web e server</h2>
+    <details class="issue">
+      <summary>«Accesso negato» sulla pagina di gioco</summary>
+      <div class="a">
+        <p>È voluto. La pagina di gioco si apre solo da sola, a partita iniziata, in uno di questi casi:</p>
+        <ul>
+          <li>dalla Dashboard;</li>
+          <li>dalla Lobby aperta sul dispositivo del server;</li>
+          <li>da un browser autorizzato, con <em>Dashboard, Console di gioco, Autorizza questo browser</em>.</li>
+        </ul>
+        <p>L'apertura automatica va accesa nelle opzioni, alla voce <em>Accesso pagine</em>.</p>
+      </div>
+    </details>
+    <details class="issue">
+      <summary>Troppi tentativi di password</summary>
+      <div class="a"><p>Dopo 5 errori l'attesa raddoppia a ogni tentativo sbagliato, fino a 15 minuti. Aspetta e riprova.</p></div>
+    </details>
+    <details class="issue" id="password-dimenticata" data-k="dimenticata persa perso recupero recuperare reset azzerare">
+      <summary>Ho dimenticato la password dell'organizzatore</summary>
+      <div class="a">
+        <p>Il server non ha un recupero della password. La password sta nel database, il file <code>data/calvarina.db</code> dentro la cartella del server.</p>
+        <p>A server spento puoi eliminare quel file: al prossimo avvio il server riparte da zero. Attenzione, perché insieme alla password perdi anche squadre, carte e storico delle partite.</p>
+      </div>
+    </details>
+    <details class="issue">
+      <summary>«Spegni il Raspberry» non funziona</summary>
+      <div class="a">
+        <p>Il server deve avere il permesso di eseguire <code>/sbin/shutdown</code>: i due comandi sono nella pagina <a href="download.html#raspberry">Download</a>. Il pulsante non funziona a partita in corso.</p>
+        <p>Dopo lo spegnimento, aspetta che il LED verde smetta di lampeggiare prima di togliere la corrente.</p>
+      </div>
+    </details>
+  </section>
+
+  <p class="empty card">Nessuna voce con queste parole. Prova con un termine più semplice, oppure <a href="chi-siamo.html#contatti">scrivici</a>.</p>
+
+  <div class="cta-band rv" style="margin-top:clamp(56px,7vw,90px)">
+    <div>
+      <h2>Non hai trovato la risposta?</h2>
+      <p>Scrivici, oppure apri una segnalazione su GitHub.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-ghost" href="chi-siamo.html#contatti">Contattaci</a>
+      <a class="link-arrow" href="guida.html">Guida completa</a>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="index.html" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+        <p>Calvarina. Gestione partite softair.</p>
+        <p>Fatto dai Muddy Fighters, Vicenza.</p>
+        <p>Gratis e open source, licenza <span class="nb">GPL-3.0</span>.</p>
+      </div>
+      <div>
+        <h2>Il sito</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="come-funziona.html">Come funziona</a></li>
+          <li><a href="guida.html">Guida completa</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="problemi.html" aria-current="page">Risoluzione problemi</a></li>
+          <li><a href="commenti.html">Commenti</a></li>
+          <li><a href="chi-siamo.html">Chi siamo e contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Il progetto</h2>
+        <ul>
+          <li><a href="https://github.com/mona123412/calvarina_server" rel="noopener">Codice del server su GitHub</a></li>
+          <li><a href="https://github.com/mona123412/app_calvarina" rel="noopener">Codice dell'app su GitHub</a></li>
+          <li><a href="mailto:muddyfighters.outdoor@gmail.com">muddyfighters.outdoor@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Il video in apertura è generato con l'intelligenza artificiale. Le schermate dell'app e del server sono vere.</span>
+      <span>Licenza <span class="nb">GPL-3.0</span></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

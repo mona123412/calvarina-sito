@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guida completa a Calvarina</title>
+<meta name="description" content="Tutto su Calvarina: com'è fatto il sistema, le fasi di una partita, l'inizio sincronizzato, le quattro modalità con ogni opzione, le carte NFC, l'app, il server, la sicurezza e la tecnologia.">
+<meta name="theme-color" content="#0B0D17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23F26946'/%3E%3Cpath d='M20 8.5A11.5 11.5 0 1 1 8.5 20' fill='none' stroke='%230B0D17' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='20' r='4.4' fill='%230B0D17'/%3E%3C/svg%3E">
+<!-- DA CAMBIARE QUANDO VAI ONLINE: sostituisci https://INDIRIZZO-DEL-SITO con l'indirizzo vero del sito (4 righe qui sotto) -->
+<link rel="canonical" href="https://INDIRIZZO-DEL-SITO/guida.html">
+<meta property="og:url" content="https://INDIRIZZO-DEL-SITO/guida.html">
+<meta property="og:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<meta name="twitter:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<!-- fine delle righe da cambiare -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Calvarina">
+<meta property="og:title" content="Guida completa a Calvarina">
+<meta property="og:description" content="Tutto su Calvarina: com'è fatto il sistema, le fasi di una partita, l'inizio sincronizzato, le quattro modalità con ogni opzione, le carte NFC, l'app, il server, la sicurezza e la tecnologia.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="env" aria-hidden="true"><i></i><i></i></div>
+<nav class="nav solid" aria-label="Principale">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+    <ul class="nav-links" id="menu">
+      <li><a href="come-funziona.html">Come funziona</a></li>
+      <li><a href="guida.html" aria-current="page">Guida</a></li>
+      <li><a href="problemi.html">Problemi</a></li>
+      <li><a href="commenti.html">Commenti</a></li>
+      <li><a href="chi-siamo.html">Chi siamo</a></li>
+    </ul>
+    <a class="btn btn-sm" href="download.html">Scarica gratis</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri o chiudi il menu"><span></span></button>
+  </div>
+</nav>
+<main id="main" tabindex="-1">
+
+<header class="page-head">
+  <span class="ghost" aria-hidden="true">9</span>
+  <div class="wrap">
+    <span class="kicker rv">Guida completa</span>
+    <h1 class="h-xl rv" style="--i:1">Tutto Calvarina, capitolo per capitolo.</h1>
+    <p class="lede rv" style="--i:2">Nove capitoli, dall'accensione del server fino al codice. Se hai fretta c'è la <a href="come-funziona.html">versione in breve</a>. Se qualcosa non va, guarda la <a href="problemi.html">risoluzione problemi</a>.</p>
+  </div>
+</header>
+
+<div class="wrap guide">
+
+  <aside class="toc" aria-label="Indice della guida">
+    <h2>Indice</h2>
+    <ol>
+      <li><a href="#sistema">1. Com'è fatto il sistema</a></li>
+      <li><a href="#flusso">2. Le fasi di una partita</a></li>
+      <li><a href="#sincronizzazione">3. L'inizio sincronizzato</a></li>
+      <li><a href="#modalita">4. Le modalità di gioco</a>
+        <ol>
+          <li><a href="#deathmatch">Deathmatch</a></li>
+          <li><a href="#bandiera">Cattura la bandiera</a></li>
+          <li><a href="#dominio">Dominio</a></li>
+          <li><a href="#bomba">Bomba</a></li>
+          <li><a href="#gioco-personalizzato">Gioco personalizzato</a></li>
+        </ol>
+      </li>
+      <li><a href="#nfc">5. Le carte NFC</a></li>
+      <li><a href="#app">6. L'app per telefono</a></li>
+      <li><a href="#server">7. Il server e le sue pagine</a></li>
+      <li><a href="#sicurezza">8. Sicurezza e anti-furbetti</a></li>
+      <li><a href="#tecnologia">9. Per chi sviluppa</a></li>
+    </ol>
+  </aside>
+
+  <div>
+    <details class="toc-m">
+      <summary>Indice della guida</summary>
+      <ol>
+        <li><a href="#sistema">1. Com'è fatto il sistema</a></li>
+        <li><a href="#flusso">2. Le fasi di una partita</a></li>
+        <li><a href="#sincronizzazione">3. L'inizio sincronizzato</a></li>
+        <li><a href="#modalita">4. Le modalità di gioco</a>
+          <ol>
+            <li><a href="#deathmatch">Deathmatch</a></li>
+            <li><a href="#bandiera">Cattura la bandiera</a></li>
+            <li><a href="#dominio">Dominio</a></li>
+            <li><a href="#bomba">Bomba</a></li>
+            <li><a href="#gioco-personalizzato">Gioco personalizzato</a></li>
+          </ol>
+        </li>
+        <li><a href="#nfc">5. Le carte NFC</a></li>
+        <li><a href="#app">6. L'app per telefono</a></li>
+        <li><a href="#server">7. Il server e le sue pagine</a></li>
+        <li><a href="#sicurezza">8. Sicurezza e anti-furbetti</a></li>
+        <li><a href="#tecnologia">9. Per chi sviluppa</a></li>
+      </ol>
+    </details>
+
+    <article class="prose">
+
+      <!-- ===== 1 ===== -->
+      <h2 id="sistema"><span class="sec-num">CAPITOLO 1</span>Com'è fatto il sistema</h2>
+      <p>Calvarina è fatto di tre pezzi che parlano tra loro nella stessa rete locale.</p>
+      <ul>
+        <li><strong>Il server</strong> è il cervello della partita. Decide sempre lui fasi, tempi e punteggi, e salva tutto in un file (<code>data/calvarina.db</code>). Gira su un PC Windows o Linux, oppure su un Raspberry Pi. La porta predefinita è la <strong>5080</strong>.</li>
+        <li><strong>L'app per telefono</strong>, solo Android, è il terminale del giocatore.</li>
+        <li><strong>Le pagine web del server</strong> si aprono da qualsiasi browser in rete: Lobby, Dashboard, Impostazioni e pagina di gioco.</li>
+      </ul>
+      <figure class="figure" data-in>
+        <svg class="dia" viewBox="0 0 640 300" role="img" aria-label="Schema della rete: i telefoni e i browser sono collegati al server Calvarina dentro la stessa rete locale.">
+          <rect x="6" y="20" width="628" height="270" rx="18" fill="none" stroke="#4A5578" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <text class="hot" x="24" y="14">RETE LOCALE (WI-FI O HOTSPOT)</text>
+          <path class="msg" pathLength="1" d="M128 80H250"/>
+          <path class="msg" pathLength="1" d="M128 155H250"/>
+          <path class="msg" pathLength="1" d="M128 230H250"/>
+          <path class="msg" pathLength="1" d="M512 80H390"/>
+          <path class="msg" pathLength="1" d="M512 155H390"/>
+          <path class="msg" pathLength="1" d="M512 230H390"/>
+          <rect x="250" y="60" width="140" height="190" rx="14" fill="#1B2033" stroke="#F26946" stroke-width="2"/>
+          <text class="lbl" x="320" y="130" text-anchor="middle">Server Calvarina</text>
+          <text x="320" y="152" text-anchor="middle">porta 5080</text>
+          <text x="320" y="172" text-anchor="middle">PC o Raspberry Pi</text>
+          <text x="320" y="192" text-anchor="middle">database SQLite</text>
+          <g fill="#141827" stroke="#4A5578" stroke-width="1.5">
+            <rect x="96" y="54" width="32" height="52" rx="6"/><rect x="96" y="129" width="32" height="52" rx="6"/><rect x="96" y="204" width="32" height="52" rx="6"/>
+            <rect x="512" y="60" width="60" height="40" rx="6"/><rect x="512" y="135" width="60" height="40" rx="6"/><rect x="512" y="210" width="60" height="40" rx="6"/>
+          </g>
+          <text x="84" y="84" text-anchor="end">Telefono</text>
+          <text x="84" y="159" text-anchor="end">Telefono</text>
+          <text x="84" y="234" text-anchor="end">Telefono</text>
+          <text x="542" y="118" text-anchor="middle">Lobby</text>
+          <text x="542" y="193" text-anchor="middle">Dashboard</text>
+          <text x="542" y="268" text-anchor="middle">Pagina di gioco</text>
+          <text x="189" y="72" text-anchor="middle">tempo reale</text>
+          <text x="451" y="72" text-anchor="middle">browser</text>
+        </svg>
+        <figcaption>I telefoni parlano con il server in tempo reale. Le pagine di gestione si aprono da un browser qualsiasi.</figcaption>
+      </figure>
+      <div class="note-box ok">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.500l3 3 5-6"/></svg>
+        <p><strong>Internet non serve.</strong> Tutto avviene nella rete locale. Le pagine web non caricano niente dall'esterno: anche i grafici sono disegnati a mano proprio per funzionare offline.</p>
+      </div>
+
+      <h3 id="rete">La rete</h3>
+      <p>Server e telefoni devono stare nella <strong>stessa rete locale</strong>. Puoi scegliere tra:</p>
+      <ul>
+        <li>una <strong>Wi-Fi esistente</strong>: il router di casa, del club o del campo;</li>
+        <li>un <strong>hotspot</strong>, di un telefono o di un router portatile, a cui colleghi server e telefoni.</li>
+      </ul>
+      <p>I telefoni si collegano scrivendo <strong>l'indirizzo IP del server</strong>, per esempio <code>192.168.1.10</code>. La porta 5080 è sottintesa: se l'hai cambiata scrivi <code>ip:porta</code>. Non c'è una ricerca automatica del server, quindi l'indirizzo va detto ai giocatori. Lo trovi sul PC o sul Raspberry (vedi <a href="problemi.html#trovare-ip">come trovare l'IP</a>).</p>
+
+      <!-- ===== 2 ===== -->
+      <h2 id="flusso"><span class="sec-num">CAPITOLO 2</span>Le fasi di una partita</h2>
+      <p>Sul telefono il percorso è automatico: si passa da una fase all'altra senza pulsanti per tornare indietro.</p>
+      <ol class="phase plain">
+        <li><b>Lobby</b><span>I telefoni entrano e scelgono squadra e nome. L'organizzatore prepara la partita dalla Dashboard.<em>Sul telefono: squadre, modalità e regole in sola lettura, e la scritta «In attesa che l'organizzatore avvii…»</em></span></li>
+        <li><b>Carta squadra, solo se serve</b><span>In Cattura la bandiera statica o dinamica con NFC, ogni squadra scansiona una propria carta-bandiera.<em>Sul telefono: «Avvicina una carta della tua squadra», poi «Carta verificata ✓» e Procedi.</em></span></li>
+        <li><b>Pre-game</b><span>Ognuno preme «SONO PRONTO». Se servono le carte, il telefono deve prima averle ricevute dal server.<em>Sul telefono: un grande pulsante tondo e l'elenco di chi è pronto.</em></span></li>
+        <li><b>Conto alla rovescia</b><span>Quando tutti sono pronti parte il conto alla rovescia, da 3 a 30 secondi (di base 10). Chiunque può premere FERMA.<em>Sul telefono: un numero gigante e il pulsante FERMA.</em></span></li>
+        <li><b>In gioco</b><span>La schermata della modalità, il timer e l'ARRESTO DI EMERGENZA, sempre presente.</span></li>
+        <li><b>Risultati</b><span>Chi ha vinto, perché è finita, i punteggi e la tua statistica personale.<em>Sul telefono: «VINCE ROSSA», «Hai vinto! 🏆», la tabella e «Torna alla lobby».</em></span></li>
+      </ol>
+      <div class="shots">
+        <figure><img src="assets/img/telefono/04_lobby.webp" width="702" height="1400" loading="lazy" alt="La lobby sul telefono: modalità Bomba, squadre e giocatori."><figcaption>Lobby</figcaption></figure>
+        <figure><img src="assets/img/telefono/05_pregame.webp" width="702" height="1400" loading="lazy" alt="Il pre-game sul telefono: il pulsante tondo Sono pronto, arancione."><figcaption>Pre-game</figcaption></figure>
+        <figure><img src="assets/img/telefono/06_pregame-pronto.webp" width="702" height="1400" loading="lazy" alt="Il pre-game sul telefono dopo aver premuto: Pronto, in verde."><figcaption>Pronto</figcaption></figure>
+        <figure><img src="assets/img/telefono/07_conto-alla-rovescia.webp" width="702" height="1400" loading="lazy" alt="Il conto alla rovescia sul telefono: La partita inizia tra 4."><figcaption>Conto alla rovescia</figcaption></figure>
+      </div>
+      <h4>Fermare, annullare, terminare</h4>
+      <ul>
+        <li>Se <strong>FERMA</strong> arriva quando la partita è già iniziata, diventa da solo un arresto di emergenza.</li>
+        <li>L'<strong>arresto di emergenza</strong> si può premere dal telefono, dalla Dashboard o dalla pagina di gioco. Ferma tutto per tutti e la partita viene segnata come <strong>annullata</strong>: non conta nelle statistiche.</li>
+        <li>L'organizzatore può anche <strong>terminare</strong> la partita, con risultato valido, oppure tornare in lobby.</li>
+        <li>Alcune modalità possono <strong>fermare il round</strong> e riportare tutti al pre-game tenendo il tempo rimasto: «Round fermato: tornate in base e preparatevi a ripartire».</li>
+        <li>Una partita finisce per: tempo scaduto, scelta dell'organizzatore, emergenza, bandiere finite, bomba innescata, esplosa o disinnescata.</li>
+      </ul>
+
+      <!-- ===== 3 ===== -->
+      <h2 id="sincronizzazione"><span class="sec-num">CAPITOLO 3</span>L'inizio sincronizzato</h2>
+      <p>Il problema: con il Wi-Fi in mezzo al bosco, i messaggi arrivano a ogni telefono con un ritardo diverso. Se il server dicesse «parti ora», ognuno partirebbe in un momento suo.</p>
+      <p>Calvarina usa lo stesso metodo dei videogiochi online e del protocollo NTP, quello che tiene a posto gli orologi dei computer.</p>
+      <ol>
+        <li>Ogni telefono <strong>regola il proprio orologio</strong> su quello del server. Appena connesso manda 10 ping ravvicinati, uno ogni 100 millisecondi, poi uno ogni 3 secondi. Per ogni ping misura il ritardo di andata e ritorno e la differenza tra i due orologi.</li>
+        <li>Tiene gli ultimi 20 campioni e usa la <strong>mediana dei 5 più veloci</strong>, cioè quelli meno disturbati dai ritardi.</li>
+        <li>Quando tutti sono pronti, il server annuncia <strong>l'istante esatto</strong> in cui la partita inizierà: l'ora attuale più il conto alla rovescia.</li>
+        <li>Ogni telefono aspetta quell'istante con il suo orologio regolato e <strong>parte da solo</strong>. Fischio e schermata di gioco scattano insieme su tutti, anche se il messaggio è arrivato in momenti diversi.</li>
+      </ol>
+      <figure class="figure" data-in>
+        <svg class="dia" viewBox="0 0 520 300" role="img" aria-label="Schema: il messaggio del server arriva ai tre telefoni in momenti diversi, ma tutti partono insieme nell'istante annunciato.">
+          <text class="lbl" x="0" y="54">Server</text>
+          <text class="lbl" x="0" y="124">Telefono A</text>
+          <text class="lbl" x="0" y="184">Telefono B</text>
+          <text class="lbl" x="0" y="244">Telefono C</text>
+          <path class="row" d="M96 50H510M96 120H510M96 180H510M96 240H510"/>
+          <path class="msg" pathLength="1" d="M150 50L212 120"/>
+          <path class="msg" pathLength="1" d="M150 50L318 180"/>
+          <path class="msg" pathLength="1" d="M150 50L262 240"/>
+          <circle class="go" cx="150" cy="50" r="6"/>
+          <circle class="dot" cx="212" cy="120" r="5"/>
+          <circle class="dot" cx="318" cy="180" r="5"/>
+          <circle class="dot" cx="262" cy="240" r="5"/>
+          <text x="150" y="34" text-anchor="middle">annuncio</text>
+          <text x="212" y="140" text-anchor="middle">arriva presto</text>
+          <text x="318" y="200" text-anchor="middle">arriva tardi</text>
+          <text x="262" y="260" text-anchor="middle">arriva a metà</text>
+          <path class="t0" pathLength="1" d="M420 26V268"/>
+          <circle class="go" cx="420" cy="120" r="7"/>
+          <circle class="go" cx="420" cy="180" r="7"/>
+          <circle class="go" cx="420" cy="240" r="7"/>
+          <text class="hot" x="420" y="16" text-anchor="middle">l'istante annunciato</text>
+          <text class="hot" x="420" y="288" text-anchor="middle">VIA per tutti</text>
+          <text x="510" y="288" text-anchor="end">tempo</text>
+        </svg>
+        <figcaption>L'annuncio arriva sfalsato. Il via no.</figcaption>
+      </figure>
+      <p>Lo stesso vale per la <strong>fine a tempo</strong>. Se la connessione cade, l'app si <strong>ricollega da sola</strong>, con tentativi ogni mezzo secondo e poi via via più radi, fino a uno ogni 5 secondi. Dopo un riavvio prova a <strong>riprendere il proprio posto</strong> nella partita.</p>
+
+      <!-- ===== 4 ===== -->
+      <h2 id="modalita"><span class="sec-num">CAPITOLO 4</span>Le modalità di gioco</h2>
+      <p>Le opzioni comuni a tutte le modalità:</p>
+      <ul>
+        <li><strong>Durata:</strong> da 1 a 600 minuti, di base 15.</li>
+        <li><strong>Conto alla rovescia:</strong> da 3 a 30 secondi, di base 10.</li>
+        <li>Servono <strong>almeno 2 squadre</strong>, ognuna con almeno un telefono collegato.</li>
+        <li><strong>Nessun limite</strong> al numero di squadre e di giocatori.</li>
+      </ul>
+
+      <h3 id="deathmatch">Deathmatch</h3>
+      <ul>
+        <li>Sul telefono c'è un grande pulsante <strong>«SONO STATO COLPITO»</strong>, con il suono di uno sparo. Ognuno conta le proprie morti.</li>
+        <li><strong>Vince la squadra con meno morti.</strong></li>
+        <li>Opzione: chi vede le morti sul telefono, tra propria squadra e squadre nemiche. Le proprie si vedono sempre.</li>
+        <li>A fine partita: statistica personale «morti».</li>
+      </ul>
+      <div class="shots two">
+        <figure><img src="assets/img/telefono/08_deathmatch.webp" width="702" height="1400" loading="lazy" alt="Deathmatch sul telefono: il pulsante Sono stato colpito, le morti per squadra e il timer."><figcaption>Sul telefono</figcaption></figure>
+        <figure><img src="assets/img/telefono/09_fine-partita-vittoria.webp" width="702" height="1400" loading="lazy" alt="Fine partita sul telefono: Vince Rossa, Hai vinto, con la tabella."><figcaption>A fine partita</figcaption></figure>
+      </div>
+
+      <h3 id="bandiera">Cattura la bandiera</h3>
+      <p>Le bandiere possono essere <strong>carte NFC registrate</strong> oppure <strong>codici numerici casuali</strong> di 3 o 4 cifre. Ci sono tre tipi di partita.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tipo</th><th>Regole</th><th>Punteggio</th></tr></thead>
+          <tbody>
+            <tr><td>Statica</td><td>Ogni squadra ha le sue bandiere. Una bandiera rubata diventa della squadra che l'ha presa e non si può più riprendere. Opzione: la partita termina quando tutte le bandiere sono state prese.</td><td>Bandiere possedute</td></tr>
+            <tr><td>Dinamica, solo con NFC</td><td>Come la statica, ma le bandiere si rubano all'infinito: si può vincere all'ultimo secondo.</td><td>Bandiere possedute</td></tr>
+            <tr><td>Sparsa</td><td>Bandiere neutre nascoste per la mappa: chi le porta in base fa punto. Si può fermare la partita a ogni cattura (si torna al pre-game) e in quel caso rimettere in gioco le bandiere alla ripartenza, altrimenti con l'ultima bandiera la partita finisce. Senza lo stop, si può terminare quando le bandiere sono finite.</td><td>Catture</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4>Con le carte NFC</h4>
+      <p>Si porta la bandiera in base e la si avvicina al telefono. Statica e dinamica usano le carte assegnate alle squadre, la sparsa usa le carte <strong>neutre</strong>, cioè senza squadra. In statica e dinamica ogni squadra fa prima il <strong>check-in</strong> della propria carta.</p>
+      <h4>Senza carte NFC</h4>
+      <ul>
+        <li><strong>Statica:</strong> ogni telefono mostra il codice segreto della bandiera che custodisce («proteggilo!»). Chi lo legge sul telefono avversario lo scrive sul proprio per catturarla.</li>
+        <li><strong>Sparsa:</strong> ogni pagina di gioco aperta, per esempio un tablet nascosto sul campo, mostra il codice di una bandiera. Chi la trova scrive il codice sul telefono.</li>
+        <li>I codici vengono <strong>rigenerati</strong> quando le bandiere tornano in gioco, perché quelli vecchi qualcuno potrebbe averli imparati. L'organizzatore vede tutti i codici in Dashboard, i telefoni no.</li>
+      </ul>
+      <h4>Sul telefono</h4>
+      <ul>
+        <li>Punteggio per squadra ed elenco delle bandiere, colorate con il colore del proprietario. Il lucchetto 🔒 segna quelle che non si possono più catturare.</li>
+        <li>Un trillo a ogni cattura e il messaggio «Bandiera X catturata dalla squadra Y (Marco)».</li>
+        <li>Opzione: chi vede bandiere e punteggi, tra propria squadra e nemiche.</li>
+        <li>A fine partita: statistica personale «bandiere catturate».</li>
+      </ul>
+      <div class="shots two">
+        <figure><img src="assets/img/telefono/15_cattura-bandiera-codici.webp" width="702" height="1400" loading="lazy" alt="Cattura la bandiera senza NFC: il codice della propria bandiera, il campo per catturare, i punteggi e le bandiere con il lucchetto."><figcaption>Statica con i codici</figcaption></figure>
+      </div>
+
+      <h3 id="dominio">Dominio</h3>
+      <ul>
+        <li>Sulla <strong>pagina di gioco</strong>, per esempio un tablet al punto da conquistare, c'è un grande pulsante per ogni squadra. Chi conquista il punto preme il proprio.</li>
+        <li><strong>Lo schermo di ogni telefono si colora della squadra che domina</strong>: «DOMINIO ROSSA» oppure «PUNTO LIBERO».</li>
+        <li><strong>Lineare:</strong> 1 punto per ogni secondo di possesso.</li>
+        <li><strong>Esponenziale:</strong> i punti della striscia sono i secondi continui moltiplicati per 2 elevato a x. La x parte da 0 e cresce di 1 ogni N secondi di possesso continuo (N si sceglie, di base 30). Se perdi il punto la striscia si azzera.</li>
+      </ul>
+      <figure class="figure" data-in>
+        <svg class="dia" viewBox="0 0 540 290" role="img" aria-label="Grafico: con il punteggio lineare 120 secondi valgono 120 punti. Con l'esponenziale e N uguale a 30, la striscia vale 60 punti a 30 secondi, 240 a 60, 720 a 90 e 1920 a 120.">
+          <path class="row" d="M50 250H510M50 140H510M50 30H510"/>
+          <text x="42" y="254" text-anchor="end">0</text>
+          <text x="42" y="144" text-anchor="end">1000</text>
+          <text x="42" y="34" text-anchor="end">2000</text>
+          <text x="162" y="272" text-anchor="middle">30 s</text>
+          <text x="275" y="272" text-anchor="middle">60 s</text>
+          <text x="387" y="272" text-anchor="middle">90 s</text>
+          <text x="500" y="272" text-anchor="middle">120 s</text>
+          <path class="msg" pathLength="1" d="M50 250L500 236.800"/>
+          <path class="t0" pathLength="1" d="M50 250L162.500 246.700V243.400L275 236.800V223.600L387.500 210.400V170.800L500 144.400V38.800"/>
+          <circle class="go" cx="162.500" cy="243.400" r="4"/><circle class="go" cx="275" cy="223.600" r="4"/><circle class="go" cx="387.500" cy="170.800" r="4"/><circle class="go" cx="500" cy="38.800" r="5"/>
+          <text class="hot" x="162" y="232" text-anchor="middle">60</text>
+          <text class="hot" x="275" y="212" text-anchor="middle">240</text>
+          <text class="hot" x="380" y="160" text-anchor="end">720</text>
+          <text class="hot" x="490" y="42" text-anchor="end">1920 punti</text>
+          <text x="440" y="228" text-anchor="middle">lineare: 120</text>
+        </svg>
+        <figcaption>Punti di una striscia continua con N = 30. In arancio l'esponenziale, in grigio il lineare.</figcaption>
+      </figure>
+      <ul>
+        <li><strong>Scadenza, se la vuoi:</strong> se la squadra non <strong>riconferma</strong> il punto ripremendo il suo pulsante entro N secondi (di base 60), il punto torna libero. Il timer di scadenza può comparire sulla pagina di gioco, sui telefoni della propria squadra e su quelli delle nemiche.</li>
+        <li>Opzione: chi vede i punti sul telefono.</li>
+      </ul>
+      <div class="shots two">
+        <figure><img src="assets/img/telefono/10_dominio-blu.webp" width="702" height="1400" loading="lazy" alt="Dominio sul telefono: schermo intero blu, domina la squadra Blu, con il timer di scadenza."><figcaption>Domina la Blu</figcaption></figure>
+        <figure><img src="assets/img/telefono/11_dominio-rossa.webp" width="702" height="1400" loading="lazy" alt="Dominio sul telefono: schermo intero rosso, domina la squadra Rossa."><figcaption>Domina la Rossa</figcaption></figure>
+      </div>
+      <figure>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>192.168.1.10:5080/game.html</span></div>
+          <div class="window-body"><img src="assets/img/server/game-dominio.webp" width="1280" height="800" loading="lazy" alt="La pagina di gioco del Dominio: un grande pulsante colorato per ogni squadra."></div>
+        </div>
+        <figcaption>La pagina di gioco sul tablet al punto da conquistare.</figcaption>
+      </figure>
+
+      <h3 id="bomba">Bomba, stile CS:GO</h3>
+      <p>Si sceglie la <strong>squadra attaccante</strong>. Tutte le altre difendono.</p>
+      <h4>L'innesco</h4>
+      <ul>
+        <li>Con una <strong>carta-chiave NFC</strong> registrata, alla pagina di gioco oppure avvicinandola al telefono di un attaccante.</li>
+        <li>Oppure con un <strong>codice</strong> che compare solo sui telefoni degli attaccanti e va digitato sul tastierino della pagina di gioco.</li>
+        <li>Dopo carta o codice si può aggiungere una <strong>prova di innesco</strong> sulla pagina di gioco. Mentre è in corso tutti vedono «INNESCO IN CORSO».</li>
+      </ul>
+      <h4>Due varianti</h4>
+      <ul>
+        <li><strong>Fine all'innesco:</strong> appena la bomba è innescata la partita finisce e vincono gli attaccanti.</li>
+        <li><strong>Difesa della bomba:</strong> parte il timer di esplosione, da 5 secondi a 60 minuti (di base 120 secondi), e il tempo di gioco si ferma. Gli attaccanti difendono la bomba, i difensori devono disinnescarla sulla pagina di gioco. Se esplode vincono gli attaccanti: «BOOM! La bomba è esplosa.» Se viene disinnescata, o se il tempo di gioco scade prima dell'innesco, vincono i difensori.</li>
+      </ul>
+      <h4>Le prove, per innesco e disinnesco</h4>
+      <p>Ogni prova ha una difficoltà da 1 a 20.</p>
+      <ul>
+        <li><strong>Tieni premuto</strong> il pulsante per N secondi, da 1 a 120 (di base 10), con la barra di avanzamento. Puoi <a href="index.html#bomba">provarla nella Home</a>.</li>
+        <li><strong>Memoria</strong> di numeri, di lettere o misti.</li>
+        <li><strong>Calcoli</strong> semplici.</li>
+        <li><strong>Unisci i puntini:</strong> tocca i numeri in ordine. Un errore fa ricominciare.</li>
+        <li><strong>Gioco personalizzato</strong>, spiegato qui sotto.</li>
+      </ul>
+      <ul>
+        <li><strong>Allarme:</strong> una sirena all'innesco, sui telefoni, sulla pagina di gioco o su entrambi.</li>
+        <li>Opzione: chi vede sul telefono il tempo all'esplosione, tra attaccanti e difensori.</li>
+      </ul>
+      <div class="shots">
+        <figure><img src="assets/img/telefono/12_bomba-codice-innesco.webp" width="702" height="1400" loading="lazy" alt="Il telefono di un attaccante con il codice di innesco 9642."><figcaption>Il codice degli attaccanti</figcaption></figure>
+        <figure><img src="assets/img/telefono/13_bomba-innescata.webp" width="702" height="1400" loading="lazy" alt="Il telefono con la scritta Bomba innescata e il timer rosso."><figcaption>Bomba innescata</figcaption></figure>
+        <figure><img src="assets/img/telefono/14_fine-partita-sconfitta.webp" width="702" height="1400" loading="lazy" alt="Fine partita: Vince Blu e Verde, Hai perso, con attaccanti e difensori."><figcaption>Hanno vinto i difensori</figcaption></figure>
+      </div>
+      <figure>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>192.168.1.10:5080/game.html</span></div>
+          <div class="window-body"><img src="assets/img/server/game-bomba-disinnesco-minigioco.webp" width="1280" height="1003" loading="lazy" alt="La pagina di gioco della Bomba: timer rosso a 01:17 e il minigioco Unisci i puntini da 1 a 10."></div>
+        </div>
+        <figcaption>Il disinnesco con «Unisci i puntini» sulla pagina di gioco.</figcaption>
+      </figure>
+
+      <h3 id="gioco-personalizzato">Gioco personalizzato per la bomba</h3>
+      <p>Per chi vuole smanettare. Dalla Dashboard incolli due riquadri: <strong>HTML</strong> per la grafica e <strong>JavaScript</strong> per la logica. Il gioco gira isolato in un riquadro protetto: non può toccare la pagina, i cookie o il server.</p>
+      <p>Le regole sono due:</p>
+      <ul>
+        <li><code>function calvarinaAvvia(contenitore)</code> la scrivi tu. Viene chiamata all'inizio e <code>contenitore</code> è l'elemento con il tuo HTML.</li>
+        <li><code>calvarinaCompletato()</code> esiste già: chiamala quando il gioco è risolto.</li>
+      </ul>
+      <p>L'esempio più piccolo possibile, un pulsante che risolve la prova:</p>
+      <div class="code"><pre><code>&lt;button id="b"&gt;Premi&lt;/button&gt;</code></pre></div>
+      <div class="code"><pre><code>function calvarinaAvvia(c) {
+  c.querySelector('#b').onclick = () =&gt; calvarinaCompletato();
+}</code></pre></div>
+
+      <!-- ===== 5 ===== -->
+      <h2 id="nfc"><span class="sec-num">CAPITOLO 5</span>Le carte NFC</h2>
+      <p>Le carte NFC fanno da <strong>bandiere</strong> in Cattura la bandiera e da <strong>chiave</strong> in Bomba.</p>
+      <h4>Carte registrate</h4>
+      <p>Il server accetta solo le carte registrate dall'organizzatore, ognuna con un nome, per esempio «Bandiera rossa 1», e una squadra, oppure neutra. Così nessuno può usare una carta portata da casa, né catturare due volte la stessa bandiera.</p>
+      <h4>Tre modi per registrarle</h4>
+      <ol>
+        <li>A mano in Dashboard, scrivendo l'identificativo.</li>
+        <li>Con un <strong>lettore NFC USB</strong> collegato al server, standard PC/SC. Il pulsante «Leggi carta» compare solo se il lettore c'è.</li>
+        <li>Con un <strong>telefono</strong>: in <em>Impostazioni, Lettura carte NFC</em> salvi le carte nel telefono, poi dalla Dashboard le prelevi dal telefono scelto.</li>
+      </ol>
+      <h4>Invio ai telefoni</h4>
+      <p>Con «Invia carte a tutti i telefoni» ogni telefono riceve e salva l'elenco, con un numero di versione, e riconosce subito le carte. Il server ricontrolla comunque ogni scansione.</p>
+      <h4>Il telefono come carta</h4>
+      <p>Se manca una carta, un telefono Android con l'emulazione di carta (HCE) può <strong>fingersi una carta</strong>, con un identificativo del tipo <code>CALV-1A2B3C4D</code>. Funziona anche con l'app in secondo piano: compare una notifica e lo schermo resta acceso, perché l'NFC funziona solo a schermo acceso. Si spegne uscendo dalla schermata. Un telefono fa da carta <strong>oppure</strong> gioca, non tutte e due le cose.</p>
+      <h4>Senza nessuna carta</h4>
+      <p>In Cattura la bandiera e in Bomba si possono usare i <strong>codici numerici</strong>.</p>
+      <div class="note-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.500v.500"/></svg>
+        <p><strong>Stesso identificativo ovunque.</strong> Telefono, lettore USB e carta emulata leggono la stessa carta allo stesso modo: prima il testo emulato, poi un record di testo NDEF, altrimenti l'UID hardware. Dettaglio tecnico: carta NDEF di tipo 4, AID <code>D2760000850101</code>.</p>
+      </div>
+
+      <!-- ===== 6 ===== -->
+      <h2 id="app"><span class="sec-num">CAPITOLO 6</span>L'app per telefono</h2>
+      <p><strong>Requisiti:</strong> Android 7.0 o superiore. L'NFC è facoltativo: serve per carte e bandiere NFC. Anche l'emulazione di carta è facoltativa. L'app è un file APK da installare a mano (vedi <a href="download.html">Download</a>).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Schermata</th><th>Cosa c'è</th></tr></thead>
+          <tbody>
+            <tr><td>Avvio</td><td>L'animazione di apertura su fondo arancio.</td></tr>
+            <tr><td>Home</td><td>«CALVARINA, Gestione partite softair» e i pulsanti: Entra nel server e gioca, Usa il telefono come carta NFC, Impostazioni, Esci dall'app (piccolo, con conferma).</td></tr>
+            <tr><td>Entra nel server</td><td>Il campo «Indirizzo IP del server», che ricorda l'ultimo, e Connetti.</td></tr>
+            <tr><td>Scegli la squadra</td><td>Un pulsante colorato per ogni squadra e il «Nome del dispositivo», al massimo 24 caratteri. I doppioni non sono ammessi.</td></tr>
+            <tr><td>Lobby</td><td>La pillola della tua squadra, modalità e regole, squadre e giocatori, «Esci dal server».</td></tr>
+            <tr><td>Carta della squadra</td><td>Solo quando serve: la scansione della carta-bandiera della squadra.</td></tr>
+            <tr><td>Pre-game</td><td>Il pulsante tondo gigante SONO PRONTO, chi è pronto, e il conto alla rovescia a tutto schermo con FERMA.</td></tr>
+            <tr><td>Gioco</td><td>Timer, pannello della modalità e ARRESTO DI EMERGENZA.</td></tr>
+            <tr><td>Fine partita</td><td>Il vincitore con il suo colore, Hai vinto o Hai perso, motivo, durata, tabella e statistica personale.</td></tr>
+            <tr><td>Telefono come carta</td><td>Una carta virtuale arancione con l'identificativo, Attiva e Disattiva.</td></tr>
+            <tr><td>Impostazioni</td><td>Suoni accesi o spenti, lettura e salvataggio delle carte, carte salvate (rinominabili), carte ricevute dal server.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="shots two">
+        <figure><img src="assets/img/telefono/01_home.webp" width="702" height="1400" loading="lazy" alt="La Home dell'app: Calvarina, Gestione partite softair, e i quattro pulsanti."><figcaption>Home</figcaption></figure>
+        <figure><img src="assets/img/telefono/02_entra-nel-server.webp" width="702" height="1400" loading="lazy" alt="La schermata Entra nel server con l'indirizzo IP 192.168.1.10."><figcaption>Entra nel server</figcaption></figure>
+      </div>
+      <h4>Fatta per il campo</h4>
+      <ul>
+        <li><strong>Schermo sempre acceso</strong>, per tutto il tempo.</li>
+        <li><strong>Niente «indietro»</strong>, né con il tasto né con il gesto. L'app viene <strong>fissata sullo schermo</strong> con il blocco app di Android: home e app recenti non portano fuori. Si esce solo con «Esci dall'app». Su un telefono normale Android chiede conferma del blocco la prima volta. Sui telefoni del club configurati come <em>device owner</em> il blocco è totale.</li>
+        <li><strong>Suoni disattivabili</strong>, tranne i fischi di inizio e fine partita.</li>
+      </ul>
+
+      <!-- ===== 7 ===== -->
+      <h2 id="server"><span class="sec-num">CAPITOLO 7</span>Il server e le sue pagine</h2>
+      <p>Il server gira su Windows, su Linux a 64 bit e su Raspberry Pi con sistema a 64 bit, provato su Pi 4 e Pi 5. Le pagine si aprono da browser all'indirizzo <code>http://IP-DEL-SERVER:5080</code>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Pagina</th><th>Chi la vede</th><th>Cosa c'è</th></tr></thead>
+          <tbody>
+            <tr><td>Lobby</td><td>Tutti</td><td>Fase della partita, modalità e regole, timer, squadre con i loro dispositivi, pulsante Dashboard.</td></tr>
+            <tr><td>Dashboard</td><td>L'organizzatore, con password</td><td>Tutto quello che serve per gestire la partita: vedi sotto.</td></tr>
+            <tr><td>Impostazioni</td><td>L'organizzatore, con password</td><td>Cambia password, chiedi o non chiedere la password, elimina password. Su Raspberry Pi c'è anche «Spegni il Raspberry»: chiede la password e non funziona a partita in corso.</td></tr>
+            <tr><td>Pagina di gioco</td><td>Solo i dispositivi autorizzati, solo durante la partita</td><td>Lo schermo interattivo sul campo: pulsanti del Dominio, bomba (tastierino, prove, minigiochi, timer), codice della bandiera nella sparsa senza NFC, tabellone, pre-game, conto alla rovescia, ARRESTO DI EMERGENZA.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h4>Le sezioni della Dashboard</h4>
+      <ul>
+        <li><strong>Partita:</strong> Avvia, Ferma conto alla rovescia, Termina, Torna alla lobby, Arresto di emergenza, l'orologio, i codici segreti della partita e i risultati.</li>
+        <li><strong>Squadre:</strong> da 2 in su, con nome e colore sempre diversi.</li>
+        <li><strong>Modalità di gioco:</strong> tutte le opzioni del capitolo 4, più <strong>Accesso pagine</strong>, per aprire da sola la pagina di gioco dalla Lobby o dalla Dashboard quando inizia la partita.</li>
+        <li><strong>Dispositivi collegati:</strong> espelli un telefono, preleva le carte salvate su un telefono.</li>
+        <li><strong>Carte accettate:</strong> aggiungi a mano o con «Leggi carta», scegli la squadra, invia a tutti i telefoni, elimina.</li>
+        <li><strong>Console di gioco:</strong> «Autorizza questo browser» ad aprire la pagina di gioco, per esempio il tablet del Dominio, e «Revoca tutti».</li>
+        <li><strong>Storico e statistiche:</strong> partite totali, valide e interrotte, durata media, giocatori medi. Quattro grafici: vittorie per squadra, partite per modalità, partite negli ultimi 30 giorni, durata media per modalità. E la tabella dello storico, con dettaglio ed eliminazione.</li>
+      </ul>
+      <figure>
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>192.168.1.10:5080/dashboard.html</span></div>
+          <div class="window-body"><img src="assets/img/server/dashboard.webp" width="1280" height="2256" loading="lazy" alt="Tutta la Dashboard: partita, squadre, opzioni della Bomba, dispositivi collegati, carte accettate, console di gioco, storico e statistiche con quattro grafici."></div>
+        </div>
+        <figcaption>La Dashboard intera, con dati dimostrativi.</figcaption>
+      </figure>
+
+      <!-- ===== 8 ===== -->
+      <h2 id="sicurezza"><span class="sec-num">CAPITOLO 8</span>Sicurezza e anti-furbetti</h2>
+      <ul>
+        <li>La password dell'organizzatore è salvata solo come impronta <strong>Argon2id</strong> (19 MiB di memoria, 2 passaggi, sale casuale). Nemmeno chi apre il database può leggerla. Minimo 6 caratteri.</li>
+        <li>Dashboard e Impostazioni sono una <strong>bolla</strong>: entri con la password e resti dentro finché non torni alla Lobby. Il cookie è HttpOnly.</li>
+        <li>Dopo <strong>5 password sbagliate</strong> dallo stesso indirizzo, l'attesa raddoppia a ogni errore, fino a <strong>15 minuti</strong>.</li>
+        <li>La <strong>pagina di gioco</strong> richiede un biglietto valido solo per la partita in corso. Lo riceve solo: la Dashboard con sessione da organizzatore, la Lobby aperta sul dispositivo del server, o un browser autorizzato dall'organizzatore. Così nessun giocatore può aprirla dal proprio telefono e, per dire, dare il Dominio alla sua squadra.</li>
+        <li>I <strong>codici</strong> di bandiere e bomba si vedono solo in Dashboard. Ogni telefono vede solo quelli che deve custodire o usare.</li>
+        <li>Valgono solo le <strong>carte registrate</strong>. In statica, una bandiera già presa non si riprende.</li>
+        <li>L'app è <strong>bloccata</strong> sullo schermo: niente uscite per sbaglio.</li>
+        <li>Le partite interrotte con l'emergenza <strong>non contano</strong> nelle statistiche.</li>
+      </ul>
+
+      <!-- ===== 9 ===== -->
+      <h2 id="tecnologia"><span class="sec-num">CAPITOLO 9</span>Per chi sviluppa</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Parte</th><th>Tecnologia</th></tr></thead>
+          <tbody>
+            <tr><td>Linguaggio</td><td>C# su .NET 10</td></tr>
+            <tr><td>Server</td><td>ASP.NET Core (minimal API e WebSocket), Kestrel, porta 5080</td></tr>
+            <tr><td>Database</td><td>SQLite con Entity Framework Core 10</td></tr>
+            <tr><td>Password</td><td>Argon2id (Konscious.Security.Cryptography)</td></tr>
+            <tr><td>Lettore NFC USB</td><td>PC/SC (libreria PCSC). Su Linux serve <code>pcscd</code>.</td></tr>
+            <tr><td>Pagine web</td><td>HTML, CSS e JavaScript puro a moduli ES. Nessuna libreria esterna, funziona offline.</td></tr>
+            <tr><td>App telefono</td><td>.NET MAUI con Blazor Hybrid, solo Android</td></tr>
+            <tr><td>NFC sul telefono</td><td>Lettura ed emulazione di carta (HCE) native Android</td></tr>
+            <tr><td>Comunicazione</td><td>WebSocket con messaggi JSON, riconnessione automatica e orologio sincronizzato in stile NTP</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Le dimensioni: circa 190 file C# lato server, più o meno 5.000 righe, con 2.500 righe di pagine web. Circa 70 file e 3.000 righe lato app. Ogni classe ha il suo file e i progetti sono separati.</p>
+      <h4>I progetti del server</h4>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Progetto</th><th>Cosa fa</th></tr></thead>
+          <tbody>
+            <tr><td><code>Calvarina.Contracts</code></td><td>Messaggi e dati condivisi con l'app telefono</td></tr>
+            <tr><td><code>Calvarina.Nfc.Protocol</code></td><td>Protocollo NFC condiviso con l'app telefono</td></tr>
+            <tr><td><code>Calvarina.Domain</code></td><td>Motore di gioco: fasi, timer, squadre, dispositivi, carte, modalità</td></tr>
+            <tr><td><code>Calvarina.Data</code></td><td>Database SQLite: squadre, carte, impostazioni, password, storico, statistiche</td></tr>
+            <tr><td><code>Calvarina.Security</code></td><td>Argon2id, sessioni dell'organizzatore, limite ai tentativi, biglietti della pagina di gioco</td></tr>
+            <tr><td><code>Calvarina.Realtime</code></td><td>WebSocket, invio a tutti, sincronizzazione dell'orologio</td></tr>
+            <tr><td><code>Calvarina.NfcReader</code></td><td>Lettore NFC USB, facoltativo</td></tr>
+            <tr><td><code>Calvarina.HostControl</code></td><td>Spegnimento del Raspberry Pi</td></tr>
+            <tr><td><code>Calvarina.Server.Api</code></td><td>Endpoint HTTP e messaggi dei telefoni</td></tr>
+            <tr><td><code>Calvarina.Server</code></td><td>L'eseguibile e le pagine web</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>L'app ha tre progetti: <code>calvarina</code> (l'app), <code>Calvarina.Client</code> (la comunicazione con il server) e <code>NfcKit</code> (lettura ed emulazione NFC).</p>
+      <h4>Aggiungere una modalità</h4>
+      <p>Per chi vuole contribuire servono cinque cose: un valore in <code>GameMode</code>, una classe che estende <code>GameModeBase</code>, una riga in <code>GameModeFactory</code>, le opzioni in Dashboard e il pannello nell'app.</p>
+      <p>Il codice e le istruzioni per compilarlo sono nella pagina <a href="download.html#sorgenti">Download, sezione sorgenti</a>.</p>
+
+    </article>
+
+    <div class="cta-band rv" style="margin-top:clamp(56px,7vw,90px)">
+      <div>
+        <h2>Letto tutto? Ora provalo.</h2>
+        <p>App Android e server per Windows, Linux e Raspberry Pi. Gratis.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="download.html">Scarica gratis</a>
+        <a class="link-arrow" href="problemi.html">Risoluzione problemi</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="index.html" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+        <p>Calvarina. Gestione partite softair.</p>
+        <p>Fatto dai Muddy Fighters, Vicenza.</p>
+        <p>Gratis e open source, licenza <span class="nb">GPL-3.0</span>.</p>
+      </div>
+      <div>
+        <h2>Il sito</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="come-funziona.html">Come funziona</a></li>
+          <li><a href="guida.html" aria-current="page">Guida completa</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="problemi.html">Risoluzione problemi</a></li>
+          <li><a href="commenti.html">Commenti</a></li>
+          <li><a href="chi-siamo.html">Chi siamo e contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Il progetto</h2>
+        <ul>
+          <li><a href="https://github.com/mona123412/calvarina_server" rel="noopener">Codice del server su GitHub</a></li>
+          <li><a href="https://github.com/mona123412/app_calvarina" rel="noopener">Codice dell'app su GitHub</a></li>
+          <li><a href="mailto:muddyfighters.outdoor@gmail.com">muddyfighters.outdoor@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Il video in apertura è generato con l'intelligenza artificiale. Le schermate dell'app e del server sono vere.</span>
+      <span>Licenza <span class="nb">GPL-3.0</span></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

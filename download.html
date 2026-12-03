@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scarica Calvarina gratis: app Android e server</title>
+<meta name="description" content="Scarica gratis l'app Android di Calvarina e il server per Windows, Linux e Raspberry Pi 4 e 5. Requisiti, installazione passo per passo e codice sorgente su GitHub.">
+<meta name="theme-color" content="#0B0D17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23F26946'/%3E%3Cpath d='M20 8.5A11.5 11.5 0 1 1 8.5 20' fill='none' stroke='%230B0D17' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='20' r='4.4' fill='%230B0D17'/%3E%3C/svg%3E">
+<!-- DA CAMBIARE QUANDO VAI ONLINE: sostituisci https://INDIRIZZO-DEL-SITO con l'indirizzo vero del sito (4 righe qui sotto) -->
+<link rel="canonical" href="https://INDIRIZZO-DEL-SITO/download.html">
+<meta property="og:url" content="https://INDIRIZZO-DEL-SITO/download.html">
+<meta property="og:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<meta name="twitter:image" content="https://INDIRIZZO-DEL-SITO/assets/img/og.jpg">
+<!-- fine delle righe da cambiare -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Calvarina">
+<meta property="og:title" content="Scarica Calvarina gratis: app Android e server">
+<meta property="og:description" content="Scarica gratis l'app Android di Calvarina e il server per Windows, Linux e Raspberry Pi 4 e 5. Requisiti, installazione passo per passo e codice sorgente su GitHub.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="env" aria-hidden="true"><i></i><i></i></div>
+<nav class="nav solid" aria-label="Principale">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+    <ul class="nav-links" id="menu">
+      <li><a href="come-funziona.html">Come funziona</a></li>
+      <li><a href="guida.html">Guida</a></li>
+      <li><a href="problemi.html">Problemi</a></li>
+      <li><a href="commenti.html">Commenti</a></li>
+      <li><a href="chi-siamo.html">Chi siamo</a></li>
+    </ul>
+    <a class="btn btn-sm" href="download.html" aria-current="page">Scarica gratis</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri o chiudi il menu"><span></span></button>
+  </div>
+</nav>
+<main id="main" tabindex="-1">
+
+<header class="page-head">
+  <span class="ghost" aria-hidden="true">0€</span>
+  <div class="wrap">
+    <span class="kicker rv">Download</span>
+    <h1 class="h-xl rv" style="--i:1">Scarica gratis.</h1>
+    <p class="lede rv" style="--i:2">Ti servono due cose: l'app sui telefoni dei giocatori e il server su un PC o su un Raspberry Pi. Nessun account, nessun pagamento. I file stanno su GitHub.</p>
+  </div>
+</header>
+
+<section class="sec" style="padding-top:0" aria-label="File da scaricare">
+  <div class="wrap">
+    <div class="dl-grid">
+
+      <!-- ========== APP ANDROID ========== -->
+      <article class="card dl wide rv" id="app">
+        <div class="dl-top">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M14 25h4"/></svg>
+          <div><h3>App Android</h3><span>FILE APK · ANDROID 7.0 O SUPERIORE · NFC CONSIGLIATO</span></div>
+        </div>
+        <p>È l'app di ogni giocatore. Va installata a mano, perché non sta sul Play Store.</p>
+        <ol>
+          <li>Scarica il file APK sul telefono.</li>
+          <li>Aprilo e consenti l'installazione da origini sconosciute quando Android lo chiede.</li>
+          <li>Apri Calvarina, premi «Entra nel server e gioca» e scrivi l'indirizzo del server.</li>
+        </ol>
+        <!-- LINK DOWNLOAD APP: quando pubblichi la release, metti qui sotto il link diretto al file APK -->
+        <a class="btn" href="https://github.com/mona123412/app_calvarina/releases/latest" rel="noopener">Scarica l'app Android</a>
+        <small>Si apre la pagina dell'ultima versione su GitHub. Senza NFC l'app funziona lo stesso, con i codici numerici.</small>
+      </article>
+
+      <!-- ========== SERVER WINDOWS ========== -->
+      <article class="card dl rv" id="windows">
+        <div class="dl-top">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="17" rx="2.500"/><path d="M11 28h10M16 23v5"/></svg>
+          <div><h3>Server per Windows</h3><span>PC A 64 BIT · NON SERVE INSTALLARE ALTRO</span></div>
+        </div>
+        <ol>
+          <li>Estrai lo zip in una cartella.</li>
+          <li>Avvia <code>Calvarina.Server.exe</code>.</li>
+          <li>Quando Windows lo chiede, consenti l'accesso alla rete.</li>
+          <li>Apri <code>http://localhost:5080</code> nel browser.</li>
+        </ol>
+        <!-- LINK DOWNLOAD SERVER WINDOWS: metti qui sotto il link diretto allo zip per Windows -->
+        <a class="btn" href="https://github.com/mona123412/calvarina_server/releases/latest" rel="noopener">Scarica per Windows</a>
+        <small>Si apre la pagina dell'ultima versione su GitHub: scegli il file per Windows.</small>
+      </article>
+
+      <!-- ========== SERVER LINUX X64 ========== -->
+      <article class="card dl rv" id="linux" style="--i:1">
+        <div class="dl-top">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="3"/><path d="M8 12l4 4-4 4M15 20h8"/></svg>
+          <div><h3>Server per Linux</h3><span>PC A 64 BIT (X64) · NON SERVE INSTALLARE ALTRO</span></div>
+        </div>
+        <p>Estrai il pacchetto e avvia il server dal terminale:</p>
+        <!-- NOME FILE: cambia calvarina-server-linux-x64.tar.gz con il nome vero del file della release -->
+        <div class="code"><pre><code>tar -xzf calvarina-server-linux-x64.tar.gz
+cd calvarina-server
+./Calvarina.Server</code></pre></div>
+        <!-- LINK DOWNLOAD SERVER LINUX: metti qui sotto il link diretto al pacchetto per Linux x64 -->
+        <a class="btn" href="https://github.com/mona123412/calvarina_server/releases/latest" rel="noopener">Scarica per Linux</a>
+        <small>Poi apri <code>http://localhost:5080</code>. Scegli il file per Linux x64.</small>
+      </article>
+
+      <!-- ========== SERVER RASPBERRY ========== -->
+      <article class="card dl wide rv" id="raspberry">
+        <div class="dl-top">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="24" height="16" rx="2.500"/><rect x="12" y="13" width="8" height="6" rx="1"/><path d="M8 8V5M13 8V5M19 8V5M24 8V5M8 27v-3M13 27v-3M19 27v-3M24 27v-3"/></svg>
+          <div><h3>Server per Raspberry Pi 4 e 5</h3><span>LINUX ARM A 64 BIT · NON SERVE INSTALLARE ALTRO</span></div>
+        </div>
+        <p>Il Raspberry è il server più comodo da portare al campo: è piccolo e resta dedicato alla partita. Serve il sistema a 64 bit.</p>
+        <!-- NOME FILE: cambia calvarina-server-linux-arm64.tar.gz con il nome vero del file della release -->
+        <div class="code"><pre><code>tar -xzf calvarina-server-linux-arm64.tar.gz
+cd calvarina-server
+./Calvarina.Server</code></pre></div>
+        <p>Poi, da un browser nella stessa rete, apri <code>http://IP-DEL-RASPBERRY:5080</code>.</p>
+        <ol>
+          <li><strong>Lettore NFC USB, se lo usi.</strong> Installa e avvia il servizio che lo gestisce:
+            <div class="code" style="margin:10px 0 0"><pre><code>sudo apt install pcscd libpcsclite1
+sudo systemctl enable --now pcscd</code></pre></div>
+          </li>
+          <li><strong>Pulsante «Spegni il Raspberry».</strong> Se il server non gira come root, dagli il permesso di spegnere. Al posto di <code>pi</code> metti l'utente che avvia il server:
+            <div class="code" style="margin:10px 0 0"><pre><code>echo 'pi ALL=(root) NOPASSWD: /sbin/shutdown' | sudo tee /etc/sudoers.d/calvarina-shutdown
+sudo chmod 440 /etc/sudoers.d/calvarina-shutdown</code></pre></div>
+          </li>
+        </ol>
+        <!-- LINK DOWNLOAD SERVER RASPBERRY: metti qui sotto il link diretto al pacchetto per Linux ARM64 -->
+        <a class="btn" href="https://github.com/mona123412/calvarina_server/releases/latest" rel="noopener">Scarica per Raspberry Pi</a>
+        <small>Si apre la pagina dell'ultima versione su GitHub: scegli il file per Linux ARM64.</small>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="t-rete">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Prima di giocare</span>
+      <h2 class="h-lg" id="t-rete">Tre cose sulla rete.</h2>
+    </div>
+    <ul class="req">
+      <li class="rv"><b>Stessa rete</b><span>Server e telefoni collegati alla stessa Wi-Fi o allo stesso hotspot.</span></li>
+      <li class="rv" style="--i:1"><b>Porta 5080</b><span>Aperta sul server. Su Windows consenti l'accesso quando il firewall lo chiede.</span></li>
+      <li class="rv" style="--i:2"><b>Niente Internet</b><span>Non serve. Tutto resta nella rete locale.</span></li>
+    </ul>
+    <p class="steps-more rv"><a class="link-arrow" href="problemi.html#connessione">Il telefono non si collega? Guarda qui</a></p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" id="sorgenti" aria-labelledby="t-codice">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">Open source</span>
+      <h2 class="h-lg" id="t-codice">Il codice è tutto su GitHub.</h2>
+      <p class="lede">Calvarina è software libero, con licenza <span class="nb">GPL-3.0</span>. Puoi leggerlo, modificarlo e ridistribuirlo: se pubblichi una versione modificata, deve restare libera anche quella.</p>
+    </div>
+    <div class="repo">
+      <a class="card rv" href="https://github.com/mona123412/calvarina_server" rel="noopener">
+        <b>github.com/mona123412/calvarina_server</b>
+        <span>Il server, le pagine web e i due progetti condivisi con l'app.</span>
+      </a>
+      <a class="card rv" href="https://github.com/mona123412/app_calvarina" rel="noopener" style="--i:1">
+        <b>github.com/mona123412/app_calvarina</b>
+        <span>L'app Android.</span>
+      </a>
+    </div>
+
+    <div class="prose" style="margin-top:clamp(40px,5vw,60px)">
+      <h3 style="margin-top:0">Compilare dai sorgenti</h3>
+      <p>Serve <strong>.NET 10 SDK</strong>. Per l'app serve anche il workload MAUI.</p>
+      <p>L'app usa due progetti che stanno nel repository del server, con percorsi relativi. Per questo le due cartelle vanno messe una accanto all'altra, così:</p>
+      <div class="code"><pre class="tree"><code>cartella-qualsiasi/
+├── calvarina_server/        <span class="c">clone del repository del server</span>
+└── app_calvarina_1.0/
+    └── app_calvarina/       <span class="c">clone del repository dell'app</span></code></pre></div>
+      <h4>Scaricare il codice</h4>
+      <div class="code"><pre><code>git clone https://github.com/mona123412/calvarina_server.git
+mkdir app_calvarina_1.0
+git clone https://github.com/mona123412/app_calvarina.git app_calvarina_1.0/app_calvarina</code></pre></div>
+      <h4>Avviare il server</h4>
+      <div class="code"><pre><code>cd calvarina_server/src/Calvarina.Server
+dotnet run</code></pre></div>
+      <p>Il server ascolta su <code>http://0.0.0.0:5080</code>. La porta si cambia in <code>appsettings.json</code>, alla voce <code>Urls</code>.</p>
+      <h4>Compilare l'app</h4>
+      <div class="code"><pre><code>cd app_calvarina_1.0/app_calvarina
+dotnet build calvarina/calvarina.csproj -c Release</code></pre></div>
+      <h4>Creare i pacchetti del server</h4>
+      <p>Dalla cartella <code>calvarina_server</code>. I pacchetti sono autonomi: sul computer di arrivo non serve installare .NET.</p>
+      <div class="code"><pre><code>dotnet publish src/Calvarina.Server -c Release -r win-x64     --self-contained -o publish/win-x64
+dotnet publish src/Calvarina.Server -c Release -r linux-x64   --self-contained -o publish/linux-x64
+dotnet publish src/Calvarina.Server -c Release -r linux-arm64 --self-contained -o publish/linux-arm64</code></pre></div>
+      <p>Vuoi capire com'è organizzato il codice o aggiungere una modalità? Leggi il capitolo <a href="guida.html#tecnologia">Per chi sviluppa</a> della guida.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="index.html" aria-label="Calvarina, pagina iniziale"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="11" fill="#F26946"/><path d="M20 8.5A11.5 11.5 0 1 1 8.5 20" fill="none" stroke="#0B0D17" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.4" fill="#0B0D17"/></svg><b>Calvarina</b></a>
+        <p>Calvarina. Gestione partite softair.</p>
+        <p>Fatto dai Muddy Fighters, Vicenza.</p>
+        <p>Gratis e open source, licenza <span class="nb">GPL-3.0</span>.</p>
+      </div>
+      <div>
+        <h2>Il sito</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="come-funziona.html">Come funziona</a></li>
+          <li><a href="guida.html">Guida completa</a></li>
+          <li><a href="download.html" aria-current="page">Download</a></li>
+          <li><a href="problemi.html">Risoluzione problemi</a></li>
+          <li><a href="commenti.html">Commenti</a></li>
+          <li><a href="chi-siamo.html">Chi siamo e contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Il progetto</h2>
+        <ul>
+          <li><a href="https://github.com/mona123412/calvarina_server" rel="noopener">Codice del server su GitHub</a></li>
+          <li><a href="https://github.com/mona123412/app_calvarina" rel="noopener">Codice dell'app su GitHub</a></li>
+          <li><a href="mailto:muddyfighters.outdoor@gmail.com">muddyfighters.outdoor@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Il video in apertura è generato con l'intelligenza artificiale. Le schermate dell'app e del server sono vere.</span>
+      <span>Licenza <span class="nb">GPL-3.0</span></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
