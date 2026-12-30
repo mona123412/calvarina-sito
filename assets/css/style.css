@@ -512,7 +512,8 @@ pre .c{color:#7d859c}
 figure{margin:0}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;align-items:end}
 .shots figure{text-align:center}
-.shots img{margin-inline:auto;max-height:420px;width:auto;filter:drop-shadow(0 24px 30px rgba(0,0,0,.5))}
+/* larghezza fissa: con "auto" le schermate non ancora caricate sono alte zero e i link ai capitoli si fermano troppo in alto */
+.shots img{margin-inline:auto;width:210px;filter:drop-shadow(0 24px 30px rgba(0,0,0,.5))}
 .shots.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:520px}
 
 /* come funziona: righe alternate */
@@ -564,6 +565,7 @@ figure{margin:0}
   .guide{grid-template-columns:minmax(0,1fr)}
   .toc{display:none}
   .toc-m{display:block;position:sticky;top:var(--nav-h);z-index:20;margin:0 calc(-1*var(--gutter)) 10px;padding:0 var(--gutter);background:rgba(11,13,23,.94);border-bottom:1px solid var(--line)}
+  .guide h2[id],.guide h3[id]{scroll-margin-top:58px} /* altezza della barra "Indice della guida", che altrimenti copre il titolo */
   .toc-m summary{display:flex;justify-content:space-between;align-items:center;padding:14px 0;cursor:pointer;list-style:none;font-weight:600}
   .toc-m summary::-webkit-details-marker{display:none}
   .toc-m summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg) translate(-3px,-3px);transition:transform .35s var(--ease-out)}
