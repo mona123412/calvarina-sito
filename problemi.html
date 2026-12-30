@@ -225,6 +225,13 @@ sudo systemctl enable --now pcscd</code></pre></div>
         <p>L'apertura automatica va accesa nelle opzioni, alla voce <em>Accesso pagine</em>.</p>
       </div>
     </details>
+    <details class="issue" id="senza-password" data-k="password impostare sicurezza chiunque estranei aperta organizzatore">
+      <summary>La Dashboard si apre senza chiedere la password</summary>
+      <div class="a">
+        <p>Non è ancora impostata, oppure la richiesta è spenta. Finché è così, chiunque sia nella stessa rete può gestire la partita.</p>
+        <p>In <em>Dashboard, Impostazioni</em> usa «Imposta una password». Se c'è già, metti la spunta a «Chiedi la password per entrare in dashboard e impostazioni».</p>
+      </div>
+    </details>
     <details class="issue">
       <summary>Troppi tentativi di password</summary>
       <div class="a"><p>Dopo 5 errori l'attesa raddoppia a ogni tentativo sbagliato, fino a 15 minuti. Aspetta e riprova.</p></div>
@@ -232,8 +239,9 @@ sudo systemctl enable --now pcscd</code></pre></div>
     <details class="issue" id="password-dimenticata" data-k="dimenticata persa perso recupero recuperare reset azzerare">
       <summary>Ho dimenticato la password dell'organizzatore</summary>
       <div class="a">
-        <p>Il server non ha un recupero della password. La password sta nel database, il file <code>data/calvarina.db</code> dentro la cartella del server.</p>
-        <p>A server spento puoi eliminare quel file: al prossimo avvio il server riparte da zero. Attenzione, perché insieme alla password perdi anche squadre, carte e storico delle partite.</p>
+        <p>Il server non ha un recupero della password. La password sta nella cartella <code>data</code>, dentro quella del server, insieme a squadre, carte, opzioni e storico delle partite.</p>
+        <p>Per ripartire, spegni il server e rinomina la cartella, per esempio in <code>data-vecchia</code>. Al prossimo avvio il server riparte da zero, senza password: impostane subito una nuova.</p>
+        <p>Squadre, carte e storico vanno reinseriti. Tieni però la vecchia cartella: se ti torna in mente la password, spegni il server, togli la nuova <code>data</code>, ridai il nome <code>data</code> a quella vecchia e ritrovi tutto.</p>
       </div>
     </details>
     <details class="issue">

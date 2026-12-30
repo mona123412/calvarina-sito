@@ -457,6 +457,10 @@
 
       <!-- ===== 8 ===== -->
       <h2 id="sicurezza"><span class="sec-num">CAPITOLO 8</span>Sicurezza e anti-furbetti</h2>
+      <div class="note-box warn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        <p><strong>La prima cosa da fare è impostare la password.</strong> Un server appena installato non ce l'ha, e finché manca chiunque sia nella stessa rete può entrare in Dashboard e Impostazioni. Si imposta in <em>Dashboard, Impostazioni, Imposta una password</em>.</p>
+      </div>
       <ul>
         <li>La password dell'organizzatore è salvata solo come impronta <strong>Argon2id</strong> (19 MiB di memoria, 2 passaggi, sale casuale). Nemmeno chi apre il database può leggerla. Minimo 6 caratteri.</li>
         <li>Dashboard e Impostazioni sono una <strong>bolla</strong>: entri con la password e resti dentro finché non torni alla Lobby. Il cookie è HttpOnly.</li>
